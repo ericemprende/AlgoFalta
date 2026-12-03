@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SRC = Path(__file__).parent / "articulos"
 OUT = ROOT / "landing" / "blog"
 IMGS = json.loads((Path(__file__).parent / "ilustraciones" / "imagenes.json").read_text(encoding="utf-8"))
+DINERO = json.loads((Path(__file__).parent / "monetizacion.json").read_text(encoding="utf-8"))
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
          "septiembre", "octubre", "noviembre", "diciembre"]
 
@@ -108,16 +109,19 @@ def head(title, desc, url, extra="", tipo="article"):
 <link rel="alternate" type="application/rss+xml" title="Blog de AlgoFalta" href="{SITE}/blog/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap">
-<link rel="stylesheet" href="/legal-assets/legal.css"><link rel="stylesheet" href="/blog/blog.css">{extra}</head><body>
-<header><div class="wrap"><a class="brand" href="/">{LOGO}AlgoFalta</a><span class="hdr"><a href="/blog">Blog</a><button id="theme" type="button">Modo oscuro</button></span></div></header>
+<link rel="stylesheet" href="/legal-assets/legal.css"><link rel="stylesheet" href="/blog/blog.css"><link rel="stylesheet" href="/legal-assets/espera.css">{extra}</head><body>
+<header><div class="wrap"><a class="brand" href="/">{LOGO}AlgoFalta</a><span class="hdr"><a href="/blog">Blog</a><button id="theme" type="button">Modo oscuro</button><a class="btn mini" href="#espera">Unirme</a></span></div></header>
 """
 
 
 FOOT = """<footer><div class="wrap"><span>© 2026 AlgoFalta · Hecho en Colombia</span><div class="links"><a href="/">Inicio</a><a href="/blog">Blog</a><a href="/privacidad">Privacidad</a><a href="/terminos">Términos</a><a href="/soporte">Soporte</a></div></div></footer>
-<script src="/legal-assets/legal.js"></script></body></html>
+<script src="/legal-assets/legal.js"></script><script src="/legal-assets/espera.js"></script></body></html>
 """
 
-CTA = """<div class="cta"><b>¿Y si la lista se armara sola?</b><p>AlgoFalta es la lista de mercado compartida de la casa: todos ven lo que falta en tiempo real, con precios de referencia de supermercados colombianos, cuentas claras de quién pagó qué y un bot de WhatsApp al que le escribes «se acabó el café».</p><a class="btn" href="/#descargar">Crear mi lista gratis</a></div>"""
+FORM = '''<form class="espera"><div class="fila"><input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="tu@correo.com" aria-label="Tu correo"><button type="submit">Avísame del lanzamiento</button></div><input class="trampa" name="web" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="msg" role="status"></p><p class="nota">Solo te escribiremos sobre AlgoFalta y su lanzamiento. Al unirte aceptas la <a href="/privacidad">política de privacidad</a>.</p></form>'''
+
+CTA = f"""<div class="cta" id="espera"><b>¿Y si la lista se armara sola?</b><p>AlgoFalta es la lista de mercado compartida de la casa: todos ven lo que falta en tiempo real, con precios de referencia y cuentas claras de quién pagó qué. Llega pronto a iPhone y Android, con plan gratis.</p>{FORM}</div>"""
+CTA_MEDIO = f"""<div class="cta"><b>Lleva esta lista en el celular</b><p>Estamos por lanzar AlgoFalta, la app para compartir la lista de mercado con tu casa y ver cuánto vas a gastar. Déjanos tu correo y te avisamos.</p>{FORM}</div>"""
 
 
 def figura(slug, n, img, lazy=True):
@@ -139,6 +143,39 @@ def con_imagenes(a):
             raise SystemExit(f"{a['slug']}: no existe la sección «{img['antes']}»")
         body = body.replace(h2, figura(a["slug"], n, img) + "\n" + h2, 1)
     return body
+
+
+def anuncios_head():
+    c = DINERO["adsense"]["cliente"]
+    return (f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={c}" '
+            'crossorigin="anonymous"></script>') if c else ""
+
+
+def anuncio():
+    c, b = DINERO["adsense"]["cliente"], DINERO["adsense"]["bloque_articulo"]
+    return (f'<div class="anuncio"><small>Publicidad</small><ins class="adsbygoogle" style="display:block" data-ad-client="{c}" '
+            f'data-ad-slot="{b}" data-ad-format="auto" data-full-width-responsive="true"></ins>'
+            '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>\n') if c and b else ""
+
+
+def afiliados(slug):
+    """Solo salen los productos que ya tienen enlace en monetizacion.json."""
+    ps = [p for p in DINERO["afiliados"] if p["url"] and slug in p["articulos"]]
+    if not ps:
+        return ""
+    li = "".join(f'<li><a href="{html.escape(p["url"])}" rel="sponsored nofollow noopener" target="_blank">{html.escape(p["titulo"])}</a>: '
+                 f'{html.escape(p["texto"])}</li>' for p in ps)
+    return (f'<div class="card"><b>Cosas que ayudan</b><ul>{li}</ul><small>Enlaces de afiliado: si compras, AlgoFalta puede recibir '
+            'una comisión, sin costo extra para ti.</small></div>\n')
+
+
+def con_bloques(a):
+    """Formulario antes de la 3.ª sección; afiliados y anuncio antes de la última."""
+    partes = re.split(r"(?=<h2 )", con_imagenes(a))
+    if len(partes) > 4:
+        partes[-1] = afiliados(a["slug"]) + anuncio() + partes[-1]
+        partes[3] = CTA_MEDIO + "\n" + partes[3]
+    return "".join(partes)
 
 
 def article_page(a, all_posts):
@@ -163,6 +200,7 @@ def article_page(a, all_posts):
     extra = (f'\n<meta property="og:image" content="{img}"><meta property="og:image:alt" content="{alt}"><meta property="og:image:width" content="1200">'
              f'<meta property="og:image:height" content="675"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{img}">'
              f'<meta property="article:published_time" content="{a["date"]}"><meta property="article:modified_time" content="{a["updated"]}">')
+    extra += anuncios_head()
     extra += "".join(f'\n<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     related = [p for p in all_posts if p["category"] == a["category"] and p["slug"] != a["slug"]]
     related += [p for p in all_posts if p not in related and p["slug"] != a["slug"]]
@@ -175,7 +213,7 @@ def article_page(a, all_posts):
             + f"""<main class="wrap"><article>
 <nav class="crumbs"><a href="/">Inicio</a> › <a href="/blog">Blog</a> › {html.escape(a['category'])}</nav>
 <h1>{html.escape(a['title'])}</h1><p class="meta">{fechas} · {mins} min de lectura</p>
-{con_imagenes(a)}
+{con_bloques(a)}
 {CTA}
 </article><aside class="rel"><h2>Sigue leyendo</h2><ul>{rel}</ul></aside></main>
 """ + FOOT)
@@ -192,7 +230,7 @@ def index_page(posts):
                  f"{SITE}/blog", f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>', "website")
             + f"""<main class="wrap wide"><h1>Blog de AlgoFalta</h1>
 <p class="meta">Mercado, ahorro y cuentas claras para la casa, la oficina y el negocio en Colombia.</p>
-<div class="grid">{cards}</div></main>
+<div class="grid">{cards}</div>{CTA}</main>
 """ + FOOT)
 
 
@@ -203,8 +241,8 @@ def main():
         (OUT / f"{a['slug']}.html").write_text(article_page(a, posts), encoding="utf-8")
     (OUT / "index.html").write_text(index_page(posts), encoding="utf-8")
 
-    urls = [(SITE + "/", "2026-10-18"), (SITE + "/blog", max(p["updated"] for p in posts))]
-    urls += [(f"{SITE}/{p}", "2026-10-08") for p in ["privacidad", "terminos", "soporte"]]
+    urls = [(SITE + "/", "2026-12-03"), (SITE + "/blog", max(p["updated"] for p in posts))]
+    urls += [(f"{SITE}/privacidad", "2026-12-03")] + [(f"{SITE}/{p}", "2026-10-08") for p in ["terminos", "soporte"]]
     urls += [(f"{SITE}/blog/{p['slug']}", p["updated"]) for p in posts]
     (ROOT / "landing" / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -219,6 +257,11 @@ def main():
         f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Blog de AlgoFalta</title>'
         f"<link>{SITE}/blog</link><description>Mercado, ahorro y cuentas claras en casa</description>"
         f"<language>es-co</language>{items}</channel></rss>\n", encoding="utf-8")
+    ads = ROOT / "landing" / "ads.txt"
+    if DINERO["adsense"]["cliente"]:
+        ads.write_text(f"google.com, {DINERO['adsense']['cliente'].removeprefix('ca-')}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
+    else:
+        ads.unlink(missing_ok=True)
     print(f"{len(posts)} artículos generados en {OUT}")
 
 

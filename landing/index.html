@@ -1,10 +1,19 @@
-<title>AlgoFalta</title>
+<!doctype html>
+<html lang="es-CO">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://www.algofalta.com/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AlgoFalta"><meta property="og:title" content="AlgoFalta: lista de mercado compartida con precios"><meta property="og:description" content="La lista de mercado compartida de la casa: todos ven lo que falta, cuánto va a costar y quién pagó qué. Únete a la lista de espera para iPhone y Android."><meta property="og:url" content="https://www.algofalta.com/"><meta property="og:image" content="https://www.algofalta.com/blog/img/lista-de-mercado-compartida-foto.jpg"><meta name="twitter:card" content="summary_large_image">
+<title>AlgoFalta: lista de mercado compartida con precios</title>
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="La lista de mercado compartida de la casa, con precios de referencia de supermercados colombianos y un bot en WhatsApp que la arma solo.">
+<meta name="description" content="La lista de mercado compartida de la casa: todos ven lo que falta, cuánto va a costar y quién pagó qué. Únete a la lista de espera para iPhone y Android.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap">
+<link rel="stylesheet" href="/legal-assets/espera.css">
 <style>
+#espera{scroll-margin-top:90px}
 /* Layout: Rappi-style app landing — soft white canvas, floating product "plates", phone mockups, rounded tiles. Brand from Manual de identidad 01.0 */
 :root{
   --frambuesa:#E83E75; --frambuesa-2:#D9366B; --berenjena:#302036; --rosa:#FFF4F7; --blanco:#FFFFFF;
@@ -291,7 +300,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
       <a href="#preguntas">Preguntas</a>
       <a href="/blog">Blog</a>
     </div>
-    <div class="navr"><a class="navblog" href="/blog">Blog</a><button class="tgl" id="theme" type="button" aria-label="Cambiar a modo oscuro"><i data-lucide="moon"></i></button><a class="btn" href="#descargar">Crear mi lista</a></div>
+    <div class="navr"><a class="navblog" href="/blog">Blog</a><button class="tgl" id="theme" type="button" aria-label="Cambiar a modo oscuro"><i data-lucide="moon"></i></button><a class="btn" href="#espera">Unirme</a></div>
   </div>
 </nav>
 
@@ -301,9 +310,9 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
       <span class="eyebrow">Lista de mercado compartida · <label class="geo-pick"><span class="sr">País</span><select id="pais" aria-label="Cambiar país"></select></label></span>
       <h1>Que en <span class="rot" id="lugar">la casa</span> nunca falte nada.</h1>
       <p class="lead">Una sola lista para la familia, la pareja o los roommates. Todos ven lo que hace falta en tiempo real y saben cuánto va a costar el mercado antes de salir.</p>
-      <div class="ctas" id="descargar">
-        <a class="btn" href="#descargar"><i data-lucide="apple"></i><span class="stack"><small>Próximamente en</small>App Store</span></a>
-        <a class="btn ghost" href="#descargar"><i data-lucide="play"></i><span class="stack"><small>Próximamente en</small>Google Play</span></a>
+      <div id="espera">
+        <p style="font-weight:800;margin-bottom:10px">Muy pronto en iPhone y Android. Únete a la lista de espera:</p>
+        <form class="espera"><div class="fila"><input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="tu@correo.com" aria-label="Tu correo"><button type="submit">Avísame del lanzamiento</button></div><input class="trampa" name="web" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="msg" role="status"></p><p class="nota">Solo te escribiremos sobre AlgoFalta y su lanzamiento. Al unirte aceptas la <a href="/privacidad">política de privacidad</a>.</p></form>
       </div>
       <div class="trust"><span>Gratis y sin anuncios</span><span>iPhone y Android</span><span>Precios en pesos</span><span>Cuentas claras entre todos</span></div>
     </div>
@@ -475,32 +484,32 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
         <h3>Gratis</h3><p class="for">Cualquier hogar</p>
         <div class="price">$0</div>
         <ul><li>1 grupo en la app, hasta 5 personas</li><li>100 productos activos</li><li>Catálogo con precios</li><li>Mercado más barato: 5 productos</li><li>Quién pagó y saldar cuentas</li><li>Sin anuncios</li><li class="no">Bot de WhatsApp</li></ul>
-        <a class="btn ghost" href="#descargar">Empezar gratis</a>
+        <a class="btn ghost" href="#espera" data-interes="gratis">Avísame</a>
       </div>
       <div class="plan star">
         <span class="tag">Recomendado</span>
         <h3>Plus Hogar</h3><p class="for">Familias y parejas</p>
         <div class="price"><span data-geo="p-plus">$12.900</span> <small>/mes</small></div>
         <ul><li>Grupos ilimitados</li><li>Bot en WhatsApp con voz</li><li>Mercado más barato: 15 productos</li><li>Escanear facturas</li><li>Estadísticas de gastos del grupo</li><li>Presupuesto del mercado</li><li>Despensa: avisos de «se te acaba»</li><li>Aviso de productos por vencer</li><li>Mercado recurrente</li></ul>
-        <a class="btn" href="/suscribirme?plan=plus">Probar Plus</a>
+        <a class="btn" href="#espera" data-interes="plus">Quiero Plus</a>
       </div>
       <div class="plan">
         <h3>Pro Hogar</h3><p class="for">Los que quieren ahorrar</p>
         <div class="price"><span data-geo="p-pro">$19.900</span> <small>/mes</small></div>
         <ul><li>Todo lo de Plus Hogar</li><li><b>Mercado más barato con toda la lista, sin límite</b></li><li>Alertas de descuentos</li><li>Historial de precios</li><li>Hasta 30 productos seguidos</li></ul>
-        <a class="btn ghost" href="/suscribirme?plan=pro">Probar Pro</a>
+        <a class="btn ghost" href="#espera" data-interes="pro">Quiero Pro</a>
       </div>
       <div class="plan">
         <h3>Negocio</h3><p class="for">Equipos pequeños</p>
         <div class="price"><span data-geo="p-neg">$49.900</span> <small>/mes</small></div>
         <ul><li>Hasta 10 usuarios</li><li>2.000 productos</li><li>Roles y aprobaciones</li><li>Proyectos y proveedores</li></ul>
-        <a class="btn ghost" href="#descargar">Hablar con ventas</a>
+        <a class="btn ghost" href="#espera" data-interes="negocio">Me interesa</a>
       </div>
       <div class="plan">
         <h3>Empresa</h3><p class="for">Constructoras y sedes</p>
         <div class="price"><span data-geo="p-emp">$149.900</span> <small>/mes</small></div>
         <ul><li>Hasta 50 usuarios</li><li>Productos ilimitados</li><li>Varias sedes u obras</li><li>Stock mínimo y reportes</li></ul>
-        <a class="btn ghost" href="#descargar">Hablar con ventas</a>
+        <a class="btn ghost" href="#espera" data-interes="empresa">Me interesa</a>
       </div>
     </div>
     <p class="corp">Plus Hogar anual: <span data-geo="p-anual">$129.000</span> (2 meses gratis). ¿Más de 50 personas? Plan Corporativo a la medida.</p>
@@ -524,10 +533,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
       <svg width="56" height="68" style="color:#fff"><use href="#bag"/></svg>
       <h2>¿Qué hace falta? Agrégalo a la lista.</h2>
       <p>Disponible pronto en iPhone y Android.</p>
-      <div class="ctas" style="justify-content:center">
-        <a class="btn" href="#descargar"><span class="stack"><small>Próximamente en</small>App Store</span></a>
-        <a class="btn ghost" href="#descargar"><span class="stack"><small>Próximamente en</small>Google Play</span></a>
-      </div>
+      <form class="espera" style="margin-inline:auto"><div class="fila"><input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="tu@correo.com" aria-label="Tu correo"><button type="submit">Avísame del lanzamiento</button></div><input class="trampa" name="web" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="msg" role="status"></p><p class="nota">Solo te escribiremos sobre AlgoFalta y su lanzamiento. Al unirte aceptas la <a href="/privacidad">política de privacidad</a>.</p></form>
     </div>
   </section>
 
@@ -556,6 +562,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
   },2200);
 })();
 </script>
+<script src="/legal-assets/espera.js"></script>
 <script src="comercios.js"></script>
 <script src="geo.js"></script>
 <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>

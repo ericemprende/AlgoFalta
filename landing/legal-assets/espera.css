@@ -1,0 +1,13 @@
+.espera{display:flex;flex-direction:column;gap:10px;max-width:520px;text-align:left}
+.espera .fila{display:flex;flex-wrap:wrap;gap:10px}
+.espera input[type=email]{flex:1 1 220px;min-width:0;font:700 1rem var(--font);padding:14px 18px;border:2px solid var(--line);border-radius:999px;background:var(--bg);color:var(--fg)}
+.espera button{flex:0 0 auto;border:0;border-radius:999px;padding:14px 22px;font:800 1rem var(--font);background:#C42A5D;color:#fff;cursor:pointer}
+.espera button:hover{background:#A92250}
+.espera button:disabled{opacity:.6;cursor:default}
+.espera .nota{margin:0;font-size:.85rem;opacity:.85}
+.espera .nota a{color:inherit}
+.espera .msg{margin:0;font-weight:800}
+.espera .msg:empty{display:none}
+.espera .trampa{position:absolute;left:-9999px}
+.espera.ok .fila,.espera.ok .nota{display:none}
+@media (max-width:480px){.espera button{flex:1 1 100%}}
