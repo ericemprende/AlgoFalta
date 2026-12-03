@@ -20,3 +20,8 @@ article h2{font-size:1.4rem}
 figure{margin:28px 0}
 figure img,.post img{display:block;width:100%;height:auto;border-radius:16px}
 .post img{border-radius:10px;margin-bottom:4px}
+.tabla{overflow-x:auto;margin:20px 0}
+.tabla table{width:100%;border-collapse:collapse;font-size:.95rem}
+.tabla th,.tabla td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}
+.tabla th{background:var(--soft);font-weight:800}
+.tabla td:not(:first-child){font-variant-numeric:tabular-nums}

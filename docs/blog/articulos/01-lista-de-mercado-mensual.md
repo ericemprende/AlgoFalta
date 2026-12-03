@@ -1,14 +1,15 @@
 ---
-title: Lista de mercado mensual completa para una familia en Colombia
+title: Lista de mercado mensual 2026: qué comprar y cuánto cuesta
 slug: lista-de-mercado-mensual-colombia
-description: Lista de mercado mensual completa por categorías para una familia colombiana: granos, proteínas, lácteos, frutas, aseo y más, con cantidades sugeridas.
+description: Lista de mercado mensual para una familia de 4 en Colombia: cantidades de granos, carnes, frutas y aseo, con precios. Total: unos $764.090.
 keyword: lista de mercado mensual
 category: Listas de mercado
 date: 2026-10-18
+updated: 2026-12-03
 ---
 Hacer el mercado del mes sin lista es la forma más rápida de gastar de más y, aun así, volver a la tienda a los tres días porque se acabó el aceite. Una **lista de mercado mensual** bien armada te ahorra plata, tiempo y discusiones en la casa.
 
-Esta lista está pensada para un hogar colombiano de tres a cuatro personas. Ajusta las cantidades a tu familia y tacha lo que ya tienes en la despensa antes de salir.
+Esta lista está pensada para un hogar colombiano de tres a cuatro personas. Una versión económica cuesta cerca de **$764.090 al mes**: más abajo está la tabla con precios. Ajusta las cantidades a tu familia y tacha lo que ya tienes en la despensa antes de salir.
 
 ## Granos, harinas y básicos de despensa
 
@@ -64,6 +65,52 @@ Lo fresco conviene comprarlo cada semana o cada quince días en la plaza o en la
 - Desodorante
 - Toallas higiénicas, pañales o lo que necesite cada miembro de la familia
 
+## Cuánto cuesta: lista para cuatro personas con precios
+
+| Producto | Cantidad | Costo | Tienda |
+|---|---|---|---|
+| Arroz, 2 kg | 3 | $16.650 | D1 |
+| Lenteja, 500 g | 4 | $6.360 | D1 |
+| Fríjol caraota, 500 g | 4 | $9.560 | D1 |
+| Garbanzo, 500 g | 2 | $5.380 | D1 |
+| Espagueti, 900 g | 4 | $19.200 | Mercaldas |
+| Harina de maíz, 1 kg | 3 | $7.650 | D1 |
+| Avena en hojuelas, 400 g | 2 | $9.900 | D1 |
+| Aceite vegetal, 3 L | 1 | $19.950 | D1 |
+| Panela, 1 kg | 2 | $13.000 | D1 |
+| Azúcar morena, 1 kg | 2 | $6.780 | D1 |
+| Sal, 1 kg | 1 | $2.900 | D1 |
+| Café molido, 500 g | 2 | $38.900 | D1 |
+| Atún en agua, lata de 170 g | 6 | $26.700 | D1 |
+| Huevos tipo B, 30 unidades | 3 | $43.470 | D1 |
+| Muslos de pollo, 800 g | 6 | $59.940 | D1 |
+| Carne molida de cerdo, 500 g | 4 | $45.800 | D1 |
+| Lomo de cerdo, 500 g | 3 | $40.350 | D1 |
+| Carne de res para asar, 500 g | 2 | $39.900 | D1 |
+| Queso campesino, 350 g | 3 | $28.470 | D1 |
+| Leche entera, 900 ml | 14 | $44.100 | D1 |
+| Papa, 2,5 kg | 3 | $37.200 | D1 |
+| Cebolla cabezona, 1 kg | 3 | $11.970 | D1 |
+| Cebolla larga, 500 g | 2 | $8.500 | D1 |
+| Tomate, 500 g | 10 | $36.000 | Megatiendas |
+| Banano, 500 g | 12 | $22.800 | Megatiendas |
+| Papaya, 500 g | 6 | $11.700 | Megatiendas |
+| Ahuyama, 500 g | 4 | $7.000 | Megatiendas |
+| Naranja, 500 g | 6 | $19.500 | Megatiendas |
+| Habichuela, 500 g | 3 | $11.850 | Megatiendas |
+| Lavaloza en crema, 500 g | 2 | $5.380 | Megatiendas |
+| Detergente en polvo, 2 kg | 2 | $25.600 | Mercaldas |
+| Blanqueador, 2 L | 1 | $4.000 | Mercaldas |
+| Limpiador de pisos, 500 ml | 2 | $9.980 | Megatiendas |
+| Papel higiénico, 18 rollos | 2 | $42.400 | D1 |
+| Crema dental, 100 ml | 2 | $11.900 | D1 |
+| Champú, 490 ml | 1 | $13.350 | D1 |
+| **Total** | | **$764.090** | |
+
+Precios de catálogo en línea consultados el 3 de diciembre de 2026 en D1, Megatiendas y Mercaldas, tomando opciones económicas. Cambian según la ciudad, la sede y el día: úsalos como referencia, no como cotización.
+
+Si en tu casa son menos, mira la [lista de mercado para dos personas](/blog/lista-de-mercado-para-dos-personas) o la [lista para una persona](/blog/lista-de-mercado-para-una-persona). Si te pagan por quincena, usa la [lista de mercado quincenal](/blog/lista-de-mercado-quincenal).
+
 ## Cómo usar esta lista sin gastar de más
 
 1. **Revisa la despensa primero.** La mitad del sobrecosto viene de comprar lo que ya había.
@@ -80,6 +127,9 @@ Si quieres ir más a fondo, mira cómo [armar un presupuesto de mercado familiar
 
 ### ¿Qué debe llevar una lista de mercado mensual básica?
 Granos (arroz, fríjol, lenteja), harina para arepas, aceite, azúcar o panela, café, huevos, pollo y carne, leche, papa y plátano, y los productos de aseo del hogar y personal.
+
+### ¿Cuánto cuesta el mercado mensual para una familia de 4?
+La lista con precios de este artículo suma $764.090, con aseo básico, a precios en línea de diciembre de 2026 y con opciones económicas.
 
 ### ¿Es mejor hacer mercado mensual o quincenal?
 Para los productos secos y de aseo el mercado mensual suele salir más barato. Lo fresco conviene comprarlo cada semana o cada quince días para que no se dañe.

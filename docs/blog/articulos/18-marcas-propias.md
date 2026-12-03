@@ -1,10 +1,11 @@
 ---
-title: Marcas propias de supermercado: ¿valen la pena?
+title: Marcas propias: en qué productos convienen y en cuáles no
 slug: marcas-propias-supermercados
-description: Qué son las marcas propias de los supermercados en Colombia, quién las fabrica, en qué productos conviene comprarlas y en cuáles mejor no.
+description: Marcas propias de supermercado en Colombia: quién las fabrica, en qué productos vale la pena cambiarse, en cuáles pensarlo y cómo probar sin arriesgar.
 keyword: marcas propias
 category: Ahorro
 date: 2026-10-18
+updated: 2026-12-03
 ---
 Las **marcas propias** (o marcas blancas) son los productos que llevan el nombre o la marca de la cadena de supermercados. En Colombia son cada vez más comunes y, bien escogidas, pueden bajar bastante la cuenta del mercado.
 
@@ -32,6 +33,8 @@ Verduras congeladas, papas a la francesa.
 - **Productos donde tienes una preferencia fuerte:** el champú, la crema dental o el chocolate de mesa que te gusta.
 - **Papel higiénico:** a veces el rollo rinde menos; compara metros por rollo, no solo el precio.
 - **Pañales:** depende mucho del bebé.
+
+Para ver cuánto cuesta una canasta con varias marcas propias, mira la [lista de mercado en D1](/blog/lista-de-mercado-en-d1).
 
 ## Cómo probar sin arriesgar
 

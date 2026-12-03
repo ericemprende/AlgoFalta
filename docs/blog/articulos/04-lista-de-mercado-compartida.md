@@ -1,5 +1,5 @@
 ---
-title: Lista de mercado compartida: cómo organizar las compras de toda la casa
+title: Lista de mercado compartida: cómo organizarla en casa
 slug: lista-de-mercado-compartida
 description: Por qué una lista de mercado compartida evita olvidos y compras repetidas, y cómo organizarla en familia, en pareja o con roommates.
 keyword: lista de mercado compartida

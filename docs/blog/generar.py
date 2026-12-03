@@ -5,7 +5,8 @@ Uso:  python docs/blog/generar.py
 
 Formato de cada artículo: front matter (clave: valor) entre líneas '---', y
 markdown mínimo: ## / ### títulos, párrafos, listas '- ' y '1. ', '> ' destacado,
-**negrita** y [texto](url). Los ### bajo '## Preguntas frecuentes' se publican
+**negrita**, [texto](url) y tablas '| a | b |' (la primera fila es el encabezado).
+Campo opcional 'updated': fecha de la última actualización de fondo. Los ### bajo '## Preguntas frecuentes' se publican
 también como FAQPage en JSON-LD.
 """
 import html, json, re
@@ -25,6 +26,12 @@ LOGO = ('<svg viewBox="0 0 256 312" aria-hidden="true"><path d="M76 92 A52 52 0 
         'H204q4 0 4-4V96H236q20 0 20 20V246q0 66-66 66H66Q0 312 0 246Z"/></svg>')
 
 
+def portada(slug, forma=""):
+    """Foto sin texto (docs/blog/fotos.py) si el artículo la tiene; si no, la ilustración."""
+    foto = f"{slug}-foto{forma}.jpg"
+    return foto if (OUT / "img" / foto).exists() else f"{slug}-1.jpg"
+
+
 def fecha(iso):
     d = date.fromisoformat(iso)
     return f"{d.day} de {MESES[d.month - 1]} de {d.year}"
@@ -41,12 +48,13 @@ def parse(path):
     _, fm, body = raw.split("---", 2)
     meta = dict(l.split(":", 1) for l in fm.strip().splitlines())
     meta = {k.strip(): v.strip() for k, v in meta.items()}
+    meta["updated"] = meta.get("updated", meta["date"])
     out, faq, lst, in_faq, q = [], [], None, False, None
 
     def close():
         nonlocal lst
         if lst:
-            out.append(f"</{lst}>")
+            out.append("</tbody></table></div>" if lst == "table" else f"</{lst}>")
             lst = None
 
     for block in re.split(r"\n\s*\n", body.strip()):
@@ -64,6 +72,13 @@ def parse(path):
                 if lst != tag:
                     close(); out.append(f"<{tag}>"); lst = tag
                 out.append(f"<li>{inline(re.sub(r'^(- |\d+\. )', '', line))}</li>")
+            elif line.startswith("|"):
+                celdas = [inline(c.strip()) for c in line.strip("|").split("|")]
+                if lst != "table":
+                    close(); lst = "table"
+                    out.append('<div class="tabla"><table><thead><tr>' + "".join(f'<th scope="col">{c}</th>' for c in celdas) + "</tr></thead><tbody>")
+                elif not re.fullmatch(r"[|\-: ]+", line):
+                    out.append("<tr>" + "".join(f"<td>{c}</td>" for c in celdas) + "</tr>")
             elif line.startswith("> "):
                 close(); out.append(f'<div class="card">{inline(line[2:])}</div>')
             else:
@@ -84,11 +99,11 @@ def slugify(t):
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 
 
-def head(title, desc, url, extra=""):
+def head(title, desc, url, extra="", tipo="article"):
     return f"""<!doctype html><html lang="es-CO"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">
+<title>{html.escape(title)}</title><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{url}"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:type" content="article"><meta property="og:title" content="{html.escape(title)}">
+<meta property="og:type" content="{tipo}"><meta property="og:site_name" content="AlgoFalta"><meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:locale" content="es_CO">
 <link rel="alternate" type="application/rss+xml" title="Blog de AlgoFalta" href="{SITE}/blog/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -107,7 +122,8 @@ CTA = """<div class="cta"><b>¿Y si la lista se armara sola?</b><p>AlgoFalta es 
 
 def figura(slug, n, img, lazy=True):
     load = ' loading="lazy"' if lazy else ' fetchpriority="high"'
-    return (f'<figure><img src="/blog/img/{slug}-{n}.jpg" width="1200" height="675"{load} decoding="async" '
+    archivo = portada(slug) if n == 1 else f"{slug}-{n}.jpg"
+    return (f'<figure><img src="/blog/img/{archivo}" width="1200" height="675"{load} decoding="async" '
             f'alt="{html.escape(img["alt"])}"></figure>')
 
 
@@ -127,10 +143,13 @@ def con_imagenes(a):
 
 def article_page(a, all_posts):
     url = f"{SITE}/blog/{a['slug']}"
-    portada = f"{SITE}/blog/img/{a['slug']}-1.jpg"
+    img = f"{SITE}/blog/img/{portada(a['slug'])}"
+    imgs = list(dict.fromkeys(f"{SITE}/blog/img/{portada(a['slug'], f)}" for f in ("", "-4x3", "-1x1")))
+    alt = html.escape(IMGS[a["slug"]][0]["alt"])
     ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": a["title"],
-           "description": a["description"], "datePublished": a["date"], "dateModified": a["date"],
-           "inLanguage": "es-CO", "mainEntityOfPage": url, "keywords": a["keyword"], "image": portada,
+           "description": a["description"], "datePublished": a["date"], "dateModified": a["updated"],
+           "inLanguage": "es-CO", "keywords": a["keyword"], "image": imgs,
+           "mainEntityOfPage": {"@type": "WebPage", "@id": url, "primaryImageOfPage": {"@type": "ImageObject", "url": img}},
            "author": {"@type": "Organization", "name": "AlgoFalta", "url": SITE},
            "publisher": {"@type": "Organization", "name": "AlgoFalta", "url": SITE,
                          "logo": {"@type": "ImageObject", "url": f"{SITE}/favicon.svg"}}},
@@ -141,17 +160,21 @@ def article_page(a, all_posts):
     if a["faq"]:
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in a["faq"]]})
-    extra = (f'\n<meta property="og:image" content="{portada}"><meta property="og:image:width" content="1200">'
-             f'<meta property="og:image:height" content="675"><meta name="twitter:card" content="summary_large_image">')
+    extra = (f'\n<meta property="og:image" content="{img}"><meta property="og:image:alt" content="{alt}"><meta property="og:image:width" content="1200">'
+             f'<meta property="og:image:height" content="675"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{img}">'
+             f'<meta property="article:published_time" content="{a["date"]}"><meta property="article:modified_time" content="{a["updated"]}">')
     extra += "".join(f'\n<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     related = [p for p in all_posts if p["category"] == a["category"] and p["slug"] != a["slug"]]
     related += [p for p in all_posts if p not in related and p["slug"] != a["slug"]]
     rel = "".join(f'<li><a href="/blog/{p["slug"]}">{html.escape(p["title"])}</a></li>' for p in related[:3])
     mins = max(3, round(a["words"] / 200))
-    return (head(f"{a['title']} | AlgoFalta", a["description"], url, extra)
+    # Google corta los títulos cerca de 60 caracteres: la marca solo va si cabe.
+    titulo = a["title"] if len(a["title"]) > 47 else f"{a['title']} | AlgoFalta"
+    fechas = fecha(a["date"]) if a["updated"] == a["date"] else f"Actualizado el {fecha(a['updated'])}"
+    return (head(titulo, a["description"], url, extra)
             + f"""<main class="wrap"><article>
 <nav class="crumbs"><a href="/">Inicio</a> › <a href="/blog">Blog</a> › {html.escape(a['category'])}</nav>
-<h1>{html.escape(a['title'])}</h1><p class="meta">{fecha(a['date'])} · {mins} min de lectura</p>
+<h1>{html.escape(a['title'])}</h1><p class="meta">{fechas} · {mins} min de lectura</p>
 {con_imagenes(a)}
 {CTA}
 </article><aside class="rel"><h2>Sigue leyendo</h2><ul>{rel}</ul></aside></main>
@@ -159,14 +182,14 @@ def article_page(a, all_posts):
 
 
 def index_page(posts):
-    cards = "".join(f"""<a class="post" href="/blog/{p['slug']}"><img src="/blog/img/{p['slug']}-1.jpg" width="1200" height="675" loading="lazy" alt=""><span class="cat">{html.escape(p['category'])}</span>
+    cards = "".join(f"""<a class="post" href="/blog/{p['slug']}"><img src="/blog/img/{portada(p['slug'])}" width="1200" height="675" loading="lazy" alt=""><span class="cat">{html.escape(p['category'])}</span>
 <h2>{html.escape(p['title'])}</h2><p>{html.escape(p['description'])}</p><span class="meta">{fecha(p['date'])}</span></a>""" for p in posts)
     ld = {"@context": "https://schema.org", "@type": "Blog", "name": "Blog de AlgoFalta", "url": f"{SITE}/blog",
           "inLanguage": "es-CO", "blogPost": [{"@type": "BlogPosting", "headline": p["title"],
                                                 "url": f"{SITE}/blog/{p['slug']}", "datePublished": p["date"]} for p in posts]}
     return (head("Blog de AlgoFalta: mercado, ahorro y cuentas claras en casa",
                  "Listas de mercado, consejos para ahorrar en el supermercado, presupuesto familiar y cómo dividir gastos en casa, pensado para Colombia.",
-                 f"{SITE}/blog", f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
+                 f"{SITE}/blog", f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>', "website")
             + f"""<main class="wrap wide"><h1>Blog de AlgoFalta</h1>
 <p class="meta">Mercado, ahorro y cuentas claras para la casa, la oficina y el negocio en Colombia.</p>
 <div class="grid">{cards}</div></main>
@@ -180,9 +203,9 @@ def main():
         (OUT / f"{a['slug']}.html").write_text(article_page(a, posts), encoding="utf-8")
     (OUT / "index.html").write_text(index_page(posts), encoding="utf-8")
 
-    urls = [(SITE + "/", "2026-10-18"), (SITE + "/blog", posts[0]["date"])]
+    urls = [(SITE + "/", "2026-10-18"), (SITE + "/blog", max(p["updated"] for p in posts))]
     urls += [(f"{SITE}/{p}", "2026-10-08") for p in ["privacidad", "terminos", "soporte"]]
-    urls += [(f"{SITE}/blog/{p['slug']}", p["date"]) for p in posts]
+    urls += [(f"{SITE}/blog/{p['slug']}", p["updated"]) for p in posts]
     (ROOT / "landing" / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n",

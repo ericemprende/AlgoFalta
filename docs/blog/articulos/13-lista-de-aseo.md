@@ -1,10 +1,11 @@
 ---
-title: Lista de aseo para el hogar: todo lo que necesitas para la casa
+title: Lista de aseo para el hogar: productos para cada zona
 slug: lista-de-aseo-del-hogar
-description: Lista completa de productos de aseo para el hogar por zonas: cocina, baño, ropa, pisos y aseo personal, con consejos para ahorrar en cada uno.
+description: Lista de productos de aseo para el hogar: cocina, baño, ropa, pisos y aseo personal. Cópiala, tacha lo que ya tienes y mira en qué puedes ahorrar.
 keyword: lista de aseo para el hogar
 category: Listas de mercado
 date: 2026-10-18
+updated: 2026-12-03
 ---
 El aseo es la parte del mercado que más se olvida y la que más rabia da cuando falta. Nadie se acuerda del papel higiénico hasta que no hay. Esta **lista de aseo para el hogar** está organizada por zonas para que no se te escape nada.
 
@@ -51,6 +52,8 @@ El aseo es la parte del mercado que más se olvida y la que más rabia da cuando
 - Máquinas de afeitar
 - Toallas higiénicas o protectores
 - Pañitos húmedos y pañales, si hay bebé
+
+¿Te acabas de mudar? Empieza por la lista del [primer mercado para un apartamento nuevo](/blog/primer-mercado-apartamento-nuevo).
 
 ## Cómo ahorrar en el aseo
 

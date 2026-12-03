@@ -1,102 +1,140 @@
 {
   "lista-de-mercado-mensual-colombia": [
-    {"k":"portada","t":"Lista de mercado mensual","c":"Listas de mercado","i":["🛒","🥚","🍚"],"alt":"Lista de mercado mensual para una familia colombiana"},
+    {"foto":"A full month's groceries for a family just unpacked on a wooden kitchen table: a tray of eggs, unbranded bags of rice and red beans, plantains, potatoes, tomatoes, a bottle of oil, milk, a block of panela, papaya and green onions.","alt":"Mercado del mes sobre la mesa: huevos, arroz, fríjol, plátano, papa y aceite"},
     {"k":"lista","t":"Granos y despensa del mes","c":"Familia de 3 a 4","i":["Arroz · 10 lb","Fríjol · 2 lb","Lenteja · 2 lb","Harina de arepa · 3 kg","Aceite · 3 L","Café y panela","Atún · 6 latas"],"antes":"Proteínas","alt":"Lista de granos y despensa para el mercado del mes"},
     {"k":"dato","t":"Revisa la despensa antes de salir","c":"Buena parte del sobrecosto del mercado viene de comprar lo que ya había en casa.","i":["🔎"],"antes":"Cómo usar esta lista sin gastar de más","alt":"Consejo: revisar la despensa antes de hacer mercado"}
   ],
   "como-ahorrar-en-el-mercado": [
-    {"k":"portada","t":"15 trucos para ahorrar en el mercado","c":"Ahorro","i":["💰","🛒","🥕"],"alt":"Trucos para ahorrar en el mercado en Colombia"},
+    {"foto":"Close view of a person's hands at a kitchen table with a small pile of coins, a blank notebook with a pen, and a cloth bag of vegetables and eggs beside them.","alt":"Manos con monedas y libreta junto a una bolsa de mercado"},
     {"k":"lista","t":"Antes de salir de casa","c":"Checklist","i":["Hacer la lista","Revisar la nevera","Planear el menú","Ponerle tope","No ir con hambre"],"antes":"En el supermercado","alt":"Checklist para antes de ir al supermercado"},
     {"k":"dato","t":"Compara el precio por unidad, no por paquete","c":"El paquete grande no siempre es el más barato: mira el precio por gramo o por mililitro.","i":["⚖️"],"antes":"Dónde y cómo comprar","alt":"Consejo: comparar el precio por unidad en el supermercado"}
   ],
   "presupuesto-de-mercado-familiar": [
-    {"k":"portada","t":"Presupuesto de mercado familiar","c":"Ahorro","i":["📊","🧾","🛒"],"alt":"Cómo hacer un presupuesto de mercado familiar"},
+    {"foto":"Kitchen table seen from a three-quarter angle: a calculator with a blank display, a blank notebook, a pen, a glass jar of coins, and fresh groceries such as tomatoes, eggs and plantains around them.","alt":"Calculadora, libreta y frasco de monedas junto al mercado"},
     {"k":"lista","t":"Reparto por categorías","c":"Ejemplo","i":["Proteínas · 30 %","Frutas y verduras · 20 %","Granos y despensa · 15 %","Aseo · 15 %","Lácteos · 10 %","Gustos · 10 %"],"antes":"Paso 4: divídelo por semanas o quincenas","alt":"Ejemplo de reparto del presupuesto de mercado por categorías"},
     {"k":"dato","t":"Un presupuesto imposible se abandona en la segunda semana","c":"Empieza por lo que gastas hoy y ajusta mes a mes.","i":["🎯"],"antes":"Paso 6: revisa al final del mes","alt":"Consejo: hacer un presupuesto de mercado realista"}
   ],
   "lista-de-mercado-compartida": [
-    {"k":"portada","t":"Lista de mercado compartida","c":"Organización","i":["📱","👨‍👩‍👧","🛒"],"alt":"Lista de mercado compartida para toda la casa"},
+    {"foto":"A Colombian mother, father and teenage daughter unpacking groceries together in a bright modest kitchen, smiling, the daughter holding a phone whose screen is not visible.","alt":"Familia organizando el mercado en la cocina"},
     {"k":"lista","t":"Lo que falta en casa","c":"Se actualiza en tiempo real","i":["Leche · 6 L","Huevos","Café","Papel higiénico","Detergente","Tomate"],"antes":"Cómo organizarla según tu hogar","alt":"Ejemplo de lista de mercado compartida con productos marcados"},
     {"k":"dato","t":"Anota lo que se acaba en el momento","c":"La lista compartida solo funciona si nadie espera al día del mercado para recordar.","i":["✍️"],"antes":"La regla de oro: anotar en el momento","alt":"Consejo: anotar en la lista apenas se acaba algo"}
   ],
   "como-dividir-gastos-con-roommates": [
-    {"k":"portada","t":"Dividir gastos con roommates sin peleas","c":"Cuentas claras","i":["🏠","🤝","💸"],"alt":"Cómo dividir gastos con roommates"},
+    {"foto":"Three young Colombian roommates around a small apartment dining table with grocery bags, coffee cups and a few coins, talking in a relaxed way.","alt":"Tres compañeros de apartamento hablando de los gastos en la mesa"},
     {"k":"lista","t":"Gastos comunes del apartamento","c":"Lo que es de todos","i":["Arriendo","Servicios","Internet","Aseo","Papel higiénico","Aceite y sal"],"antes":"2. Elijan un método de reparto","alt":"Lista de gastos comunes entre roommates"},
     {"k":"dato","t":"Quien compra, registra","c":"Cada gasto común se anota en el momento, con el monto. No a fin de mes.","i":["🧾"],"antes":"4. Hagan cuentas con regularidad","alt":"Regla para dividir gastos: quien compra registra"}
   ],
   "cuentas-claras-en-pareja": [
-    {"k":"portada","t":"Cuentas claras en pareja","c":"Cuentas claras","i":["💑","🏡","💳"],"alt":"Cómo repartir los gastos de la casa en pareja"},
+    {"foto":"A young Colombian couple sitting side by side at their kitchen table, calmly going over household expenses with a blank notebook, two coffees and groceries next to them.","alt":"Pareja revisando los gastos de la casa en la cocina"},
     {"k":"lista","t":"Tres formas de repartir","c":"Elijan la que sientan justa","i":["Mitad y mitad","Proporcional al ingreso","Cuenta común"],"antes":"El problema real: el día a día","alt":"Tres formas de repartir gastos en pareja"},
     {"k":"dato","t":"Diez minutos al mes valen más que mil reclamos","c":"Revisen juntos lo que puso cada uno y cuadren la diferencia.","i":["🗓️"],"antes":"Consejos para que funcione","alt":"Consejo para llevar cuentas claras en pareja"}
   ],
   "mercado-quincenal-o-mensual": [
-    {"k":"portada","t":"¿Mercado quincenal o mensual?","c":"Ahorro","i":["📅","🛍️","🥦"],"alt":"Mercado quincenal o mensual: cuál conviene"},
+    {"foto":"Open home refrigerator well stocked with eggs, milk in plain bottles, vegetables, fruit and containers, with a person's hand placing a papaya inside.","alt":"Nevera surtida después de hacer mercado"},
     {"k":"lista","t":"La combinación que funciona","c":"Según el tipo de producto","i":["Mensual: granos y aseo","Quincenal: carnes y lácteos","Semanal: frutas y verduras"],"antes":"La combinación que suele funcionar mejor","alt":"Combinación de mercado mensual, quincenal y semanal"},
     {"k":"dato","t":"Lo fresco comprado para un mes termina en la basura","c":"Frutas, verduras y pan: mejor cada semana.","i":["🥬"],"antes":"¿Cómo saber cuál te conviene?","alt":"Consejo: comprar los productos frescos cada semana"}
   ],
   "donde-es-mas-barato-hacer-mercado": [
-    {"k":"portada","t":"¿Dónde es más barato hacer mercado?","c":"Ahorro","i":["🏪","🧺","🍅"],"alt":"Dónde es más barato hacer mercado en Colombia"},
+    {"foto":"A colorful Colombian plaza de mercado stall overflowing with tomatoes, plantains, potatoes, avocados, papayas and onions, a shopper's hands choosing tomatoes into a reusable bag.","alt":"Persona escogiendo tomates en una plaza de mercado"},
     {"k":"lista","t":"Qué comprar en cada lugar","c":"Guía rápida","i":["Descuento: granos y aseo","Plaza: frutas y verduras","Hiper: promociones","Tienda: emergencias","Mayorista: volumen"],"antes":"Plaza de mercado","alt":"Guía de qué comprar en cada tipo de tienda"},
     {"k":"dato","t":"Ir a tres lugares para ahorrar poco puede salir caro","c":"Suma el transporte y el tiempo antes de decidir.","i":["🚌"],"antes":"Cómo comparar precios de verdad","alt":"Consejo: sumar el transporte al comparar precios"}
   ],
   "despensa-basica-colombiana": [
-    {"k":"portada","t":"Despensa básica colombiana","c":"Listas de mercado","i":["🫘","🌽","☕"],"alt":"Despensa básica de una cocina colombiana"},
+    {"foto":"Home pantry shelf with unlabeled glass jars of rice, red beans, lentils, corn flour, coffee and pasta, with a block of panela and garlic in front.","alt":"Despensa con frascos de arroz, fríjol, lenteja y café"},
     {"k":"lista","t":"Condimentos con sabor colombiano","c":"Que no falten","i":["Comino","Color (achiote)","Ajo","Pimienta","Laurel y tomillo","Caldo en cubos"],"antes":"Enlatados y conservas","alt":"Condimentos básicos de la cocina colombiana"},
     {"k":"dato","t":"Primero entra, primero sale","c":"Lo nuevo atrás y lo viejo adelante: así nada se vence escondido.","i":["📦"],"antes":"Cómo mantener la despensa sin que se te acabe nada","alt":"Consejo para organizar la despensa"}
   ],
   "como-evitar-el-desperdicio-de-comida": [
-    {"k":"portada","t":"Cómo evitar el desperdicio de comida","c":"Ahorro","i":["🍎","♻️","🥖"],"alt":"Cómo evitar el desperdicio de comida en casa"},
+    {"foto":"Hands storing leftover rice, beans and chopped vegetables in clear containers on a kitchen counter, with slightly ripe bananas and tomatoes nearby.","alt":"Manos guardando sobrados en recipientes"},
     {"k":"lista","t":"Se puede congelar","c":"Para que nada se dañe","i":["Carne y pollo","Pan y arepas","Frutas para jugo","Caldos","Cilantro picado"],"antes":"Al cocinar y comer","alt":"Alimentos que se pueden congelar"},
     {"k":"dato","t":"Anota lo que botas durante dos semanas","c":"Ponerle precio a lo que se pierde motiva más que cualquier consejo.","i":["🗑️"],"antes":"¿Cuánto se ahorra?","alt":"Consejo: medir cuánta comida se bota"}
   ],
   "lista-de-mercado-para-una-persona": [
-    {"k":"portada","t":"Mercado para una persona","c":"Listas de mercado","i":["🧑","🍳","🛒"],"alt":"Lista de mercado para una persona que vive sola"},
+    {"foto":"A small grocery haul for one person on a compact apartment kitchen counter: one paper bag, six eggs, two tomatoes, one avocado, two bananas, a small bag of rice, and a single skillet with a fried egg.","alt":"Mercado pequeño para una persona con huevos, tomate y aguacate"},
     {"k":"lista","t":"Despensa para uno","c":"Compra mensual","i":["Arroz · 3 lb","Lenteja · 1 lb","Pasta · 2","Harina de arepa · 1 kg","Avena","Atún · 4 latas"],"antes":"Proteínas (cada 15 días)","alt":"Lista de despensa para una persona"},
-    {"k":"dato","t":"Cocina una vez, come tres","c":"Una olla de lentejas el domingo, congelada en porciones, es almuerzo para varios días.","i":["🍲"],"antes":"¿Cuánto debería gastar?","alt":"Consejo para cocinar viviendo solo"}
+    {"k":"dato","t":"Cocina una vez, come tres","c":"Una olla de lentejas el domingo, congelada en porciones, es almuerzo para varios días.","i":["🍲"],"antes":"¿Cuánto cuesta el mercado para una persona?","alt":"Consejo para cocinar viviendo solo"}
   ],
   "mercado-saludable-y-economico": [
-    {"k":"portada","t":"Mercado saludable y económico","c":"Ahorro","i":["🥑","🥚","🍌"],"alt":"Mercado saludable y económico en Colombia"},
+    {"foto":"Vibrant bowl and ingredients on a wooden table: lentils, eggs, avocado, carrots, spinach, papaya and beans, simple and affordable home food.","alt":"Lentejas, huevos, aguacate y verduras sobre la mesa"},
     {"k":"lista","t":"Proteínas económicas","c":"Las que más rinden","i":["Huevos","Fríjol y lenteja","Garbanzo","Pollo por presas","Atún y sardinas"],"antes":"Frutas y verduras: compra lo que está en cosecha","alt":"Lista de proteínas económicas"},
     {"k":"dato","t":"Lo que está en cosecha es más barato y más rico","c":"En la plaza verás qué abunda esta semana.","i":["🥭"],"antes":"Lo que más encarece el mercado (y no es tan saludable)","alt":"Consejo: comprar frutas de cosecha"}
   ],
   "lista-de-aseo-del-hogar": [
-    {"k":"portada","t":"Lista de aseo para el hogar","c":"Listas de mercado","i":["🧼","🧻","🧽"],"alt":"Lista de productos de aseo para el hogar"},
+    {"foto":"Household cleaning supplies neatly grouped on a tiled counter: plain unlabeled spray bottle, sponges, yellow gloves, folded cloths, a brush, a bucket and rolls of toilet paper.","alt":"Productos de aseo: guantes, esponjas, atomizador y papel higiénico"},
     {"k":"lista","t":"Aseo de la cocina","c":"Que no falte","i":["Lavaloza","Esponjas","Limpiones","Desengrasante","Bolsas de basura","Servilletas"],"antes":"Baño","alt":"Lista de aseo para la cocina"},
     {"k":"dato","t":"En aseo, la marca propia casi siempre gana","c":"Cloro, lavaloza, bolsas y servilletas: misma función, menor precio.","i":["🏷️"],"antes":"Para roommates y oficinas","alt":"Consejo: comprar productos de aseo de marca propia"}
   ],
   "menu-semanal-economico": [
-    {"k":"portada","t":"Menú semanal económico","c":"Organización","i":["🍽️","🫓","🍗"],"alt":"Menú semanal económico para una familia colombiana"},
+    {"foto":"A home-style Colombian lunch on a wooden table: plate with white rice, red beans, chicken, ripe plantain slices and salad, with a bowl of soup and a glass of fruit juice.","alt":"Almuerzo colombiano con arroz, fríjoles, pollo y tajadas"},
     {"k":"lista","t":"Almuerzos de la semana","c":"Lunes a domingo","i":["Fríjoles con arroz","Pollo guisado","Lentejas","Carne molida","Sopa de verduras","Sudado de pollo","Ajiaco o sancocho"],"antes":"Jueves","alt":"Almuerzos del menú semanal económico"},
     {"k":"dato","t":"El sobrado de ayer es la comida de hoy","c":"Calentado, pollo desmechado y arroz frito: nada se bota.","i":["🍳"],"antes":"Lista de mercado para este menú (familia de 4)","alt":"Consejo: aprovechar los sobrados"}
   ],
   "lista-de-insumos-para-oficina": [
-    {"k":"portada","t":"Insumos de cafetería y aseo para oficina","c":"Negocios","i":["☕","🏢","🧻"],"alt":"Lista de insumos de cafetería y aseo para oficina"},
+    {"foto":"Small office coffee station: drip coffee maker with fresh coffee, plain white mugs, sugar, stirrers, napkins, with a blurred modern office behind.","alt":"Estación de café en una oficina"},
     {"k":"lista","t":"Cafetería de la oficina","c":"Checklist","i":["Café","Azúcar y endulzante","Aromáticas","Leche o crema","Agua","Vasos y mezcladores"],"antes":"Aseo","alt":"Checklist de insumos de cafetería para oficina"},
     {"k":"dato","t":"Que se acabe el café un lunes no es un detalle","c":"Un responsable de compras y una lista donde todos reportan lo que falta.","i":["⏰"],"antes":"No solo oficinas","alt":"Consejo para organizar las compras de la oficina"}
   ],
   "como-organizar-la-nevera": [
-    {"k":"portada","t":"Cómo organizar la nevera","c":"Organización","i":["🧊","🥛","🥕"],"alt":"Cómo organizar la nevera para que la comida dure más"},
+    {"foto":"Very tidy open refrigerator with clear bins holding vegetables, fruits, eggs and stacked clear containers, bright interior light.","alt":"Nevera organizada por zonas con recipientes transparentes"},
     {"k":"lista","t":"Mejor fuera de la nevera","c":"No refrigerar","i":["Papa","Cebolla cabezona","Ajo","Banano","Tomate sin madurar"],"antes":"El congelador, tu mejor aliado para ahorrar","alt":"Alimentos que no deben ir en la nevera"},
     {"k":"dato","t":"La carne va en la repisa de abajo","c":"Es la zona más fría, y así no gotea sobre otros alimentos.","i":["🥩"],"antes":"Trucos para que nada se pierda","alt":"Dónde guardar la carne en la nevera"}
   ],
   "comprar-al-por-mayor": [
-    {"k":"portada","t":"¿Comprar al por mayor vale la pena?","c":"Ahorro","i":["📦","🧻","🍚"],"alt":"Cuándo vale la pena comprar al por mayor"},
+    {"foto":"A sturdy cart in a wholesale warehouse aisle loaded with large plain sacks of rice, big unlabeled bottles of oil and a bulk pack of toilet paper.","alt":"Carro con productos al por mayor en una bodega"},
     {"k":"lista","t":"Sí conviene al por mayor","c":"No se dañan","i":["Papel higiénico","Detergente","Jabón","Bolsas","Arroz","Aceite"],"antes":"Cuándo no vale la pena","alt":"Productos que conviene comprar al por mayor"},
     {"k":"dato","t":"Compren en grupo y repartan","c":"El bulto de arroz entre varias casas, con cuentas claras de quién pagó.","i":["🤝"],"antes":"Dónde comprar al por mayor","alt":"Consejo: hacer compras al por mayor en grupo"}
   ],
   "marcas-propias-supermercados": [
-    {"k":"portada","t":"Marcas propias: ¿valen la pena?","c":"Ahorro","i":["🏷️","🛒","🧴"],"alt":"Marcas propias de supermercado en Colombia"},
+    {"foto":"A shopper's hands comparing two plain unlabeled packages of pasta in a supermarket aisle, softly blurred shelves behind.","alt":"Persona comparando dos paquetes en el supermercado"},
     {"k":"lista","t":"Buenas en marca propia","c":"Ahorro con poco riesgo","i":["Arroz y azúcar","Sal y pasta","Enlatados","Cloro y lavaloza","Bolsas de basura","Servilletas"],"antes":"Dónde pensarlo dos veces","alt":"Productos que conviene comprar en marca propia"},
     {"k":"dato","t":"Cambia un producto por mercado","c":"Prueba de a uno y anota lo que te funcionó.","i":["🧪"],"antes":"¿Cuánto se ahorra?","alt":"Consejo para probar marcas propias"}
   ],
   "lista-de-mercado-por-whatsapp": [
-    {"k":"portada","t":"Lista de mercado por WhatsApp","c":"Organización","i":["💬","🛒","📱"],"alt":"Cómo hacer la lista de mercado por WhatsApp"},
+    {"foto":"A person in a kitchen typing on a smartphone seen from behind the phone so the screen is not visible, open refrigerator softly blurred, an almost empty coffee jar on the counter.","alt":"Persona escribiendo en el celular lo que falta en la cocina"},
     {"k":"dato","t":"«Se acabó el café y faltan 2 libras de arroz»","c":"El bot lo convierte en dos productos en la lista de la casa.","i":["🤖"],"antes":"Consejos para que la casa lo adopte","alt":"Ejemplo de mensaje al bot de lista de mercado por WhatsApp"},
     {"k":"lista","t":"Así queda en la lista","c":"Lo ve toda la casa","i":["Café","Arroz · 2 lb","Leche","Pan","Detergente"],"antes":"Opción 1: una nota fijada","alt":"Lista de mercado ordenada a partir de mensajes de WhatsApp"}
   ],
   "mercado-para-estudiantes-universitarios": [
-    {"k":"portada","t":"Mercado para estudiantes","c":"Listas de mercado","i":["🎓","🍝","🥚"],"alt":"Mercado barato para estudiantes universitarios"},
+    {"foto":"A Colombian university student cooking pasta in a tiny shared apartment kitchen, backpack on a chair, eggs, tomatoes and tuna can without label on the counter.","alt":"Estudiante cocinando pasta en un apartamento pequeño"},
     {"k":"lista","t":"Comidas baratas y rápidas","c":"Para la semana de parciales","i":["Arroz con huevo y plátano","Pasta con atún","Lentejas en lote","Arepa con huevo","Avena con banano"],"antes":"Trucos para estudiantes","alt":"Comidas baratas y rápidas para estudiantes"},
     {"k":"dato","t":"Los domicilios son la fuga número uno de la mesada","c":"Una despensa básica y un domingo de cocina te salvan la semana.","i":["🛵"],"antes":"Lleva la cuenta","alt":"Consejo para estudiantes: evitar los domicilios"}
+  ],
+  "lista-de-mercado-para-dos-personas": [
+    {"foto":"A Colombian couple in their late twenties putting away groceries together in a small sunny kitchen, counter with eggs, vegetables, bread and milk.","alt":"Pareja guardando el mercado en la cocina"},
+    {"k":"lista","t":"Mercado para dos","c":"Para el mes","i":["Arroz · 4 kg","Huevos · 60","Pollo · 3,2 kg","Leche · 8 bolsas","Papa · 5 kg","Café · 500 g"],"antes":"Qué comprar una vez al mes y qué cada semana","alt":"Mercado para dos: arroz · 4 kg, huevos · 60, pollo · 3,2 kg, leche · 8 bolsas, papa · 5 kg, café · 500 g"}
+  ],
+  "lista-de-mercado-quincenal": [
+    {"foto":"Two full reusable cloth bags on a kitchen floor beside a table, overflowing with plantains, green onions, eggs, rice, bread and papaya, a person lifting one of them.","alt":"Dos bolsas de tela llenas de mercado"},
+    {"k":"lista","t":"Reparte la quincena","c":"Primera quincena","i":["Aceite","Café","Panela y sal","Mitad de los granos","Huevos y pollo","Frutas y verduras"],"antes":"Que lo fresco aguante los 15 días","alt":"Reparte la quincena: aceite, café, panela y sal, mitad de los granos, huevos y pollo, frutas y verduras"}
+  ],
+  "lista-de-mercado-semanal": [
+    {"foto":"A wicker basket filled with a week's fresh food: tomatoes, carrots, green beans, pumpkin wedge, bananas, papaya, eggs and cilantro on a kitchen counter.","alt":"Canasta con frutas, verduras y huevos para la semana"},
+    {"k":"lista","t":"Antes de salir","c":"Cinco minutos","i":["Revisar la nevera","Contar las comidas","Tachar lo que alcanza","Anotar cantidades","Escoger un día fijo"],"antes":"Cuándo no conviene el mercado semanal","alt":"Antes de salir: revisar la nevera, contar las comidas, tachar lo que alcanza, anotar cantidades, escoger un día fijo"}
+  ],
+  "cuanto-cuesta-el-mercado-mensual-en-colombia": [
+    {"foto":"A shopper in a supermarket looking at a long blank paper receipt next to a cart full of fresh groceries, face partly out of frame.","alt":"Persona mirando el recibo junto a un carrito lleno"}
+  ],
+  "mercado-con-200-mil-pesos": [
+    {"foto":"A modest but complete grocery haul arranged in rows on a light wooden table: rice, lentils, beans, eggs, chicken in a tray, pasta, potatoes, tomatoes, bananas, milk and bread, all in plain packaging, with a small wallet.","alt":"Mercado económico completo organizado sobre una mesa"},
+    {"k":"lista","t":"Comidas que salen","c":"Con $200.000","i":["Lentejas con arroz","Pollo con papa","Espagueti con carne","Arroz con atún","Crema de ahuyama","Arepas con huevo"],"antes":"Si solo tienes $100.000","alt":"Comidas que salen: lentejas con arroz, pollo con papa, espagueti con carne, arroz con atún, crema de ahuyama, arepas con huevo"}
+  ],
+  "primer-mercado-apartamento-nuevo": [
+    {"foto":"A nearly empty new apartment kitchen with moving boxes, a first bag of groceries on the counter with bread, eggs, coffee and oil, and a broom and bucket next to it.","alt":"Primer mercado en la cocina de un apartamento recién estrenado"},
+    {"k":"lista","t":"Lo que se olvida","c":"Apartamento nuevo","i":["Esponja","Bolsas de basura","Escoba y trapero","Fósforos","Abrelatas","Jabón de manos"],"antes":"Qué comprar antes de dormir allá la primera noche","alt":"Lo que se olvida: esponja, bolsas de basura, escoba y trapero, fósforos, abrelatas, jabón de manos"}
+  ],
+  "lista-de-frutas-y-verduras": [
+    {"foto":"Abundant spread of Colombian fruits and vegetables: papaya cut open, mango, lulo, passion fruit, guava, bananas, avocado, tomatoes, carrots, red onions and pumpkin on a rustic table.","alt":"Frutas y verduras colombianas: papaya, mango, lulo, guayaba y aguacate"},
+    {"k":"lista","t":"Qué va afuera de la nevera","c":"Frutas y verduras","i":["Papa","Cebolla cabezona","Ajo","Plátano","Fruta sin madurar"],"antes":"Preguntas frecuentes","alt":"Qué va afuera de la nevera: papa, cebolla cabezona, ajo, plátano, fruta sin madurar"}
+  ],
+  "lista-de-mercado-en-d1": [
+    {"foto":"Red plastic shopping basket on the floor of a small neighborhood discount grocery aisle, filled with eggs, rice, oil, milk and pasta in plain unbranded packaging, stacked cardboard boxes blurred behind.","alt":"Canasta con básicos en el pasillo de una tienda de descuento"},
+    {"k":"lista","t":"Al llegar a la tienda","c":"Checklist","i":["Lista hecha","Comparar por kilo","Probar una marca nueva","Llevar bolsas","Revisar vencimientos"],"antes":"Preguntas frecuentes","alt":"Al llegar a la tienda: lista hecha, comparar por kilo, probar una marca nueva, llevar bolsas, revisar vencimientos"}
+  ],
+  "comparacion-precios-supermercados-colombia": [
+    {"foto":"A shopper pushing a cart with fresh groceries down a bright supermarket aisle, seen from behind the cart at handle height, shelves softly blurred.","alt":"Carrito con mercado en el pasillo de un supermercado"}
+  ],
+  "lista-de-mercado-para-navidad": [
+    {"foto":"Colombian Christmas table with a plate of golden round cheese buñuelos, a caramel-colored natilla with cinnamon sliced on a plate, warm string lights and a small nativity softly blurred.","alt":"Buñuelos y natilla en una mesa de Navidad"},
+    {"k":"lista","t":"Mercado de Navidad","c":"Compra primero","i":["Natilla","Mezcla para buñuelos","Panela y canela","Arroz y aceite","Bebidas","Desechables"],"antes":"Cómo repartir los gastos de la familia","alt":"Mercado de Navidad: natilla, mezcla para buñuelos, panela y canela, arroz y aceite, bebidas, desechables"}
   ]
 }

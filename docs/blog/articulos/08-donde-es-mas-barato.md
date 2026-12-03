@@ -1,16 +1,35 @@
 ---
-title: ¿Dónde es más barato hacer mercado en Colombia? Guía por tipo de tienda
+title: ¿Dónde es más barato hacer mercado en Colombia? Precios 2026
 slug: donde-es-mas-barato-hacer-mercado
-description: Supermercados de descuento, grandes cadenas, plazas de mercado, tiendas de barrio y mayoristas: qué conviene comprar en cada uno para pagar menos en Colombia.
+description: Comparamos 10 básicos en D1, Olímpica, Jumbo y otras cadenas, y te contamos qué conviene comprar en tiendas de descuento, plaza, barrio y mayoristas.
 keyword: dónde es más barato hacer mercado
 category: Ahorro
 date: 2026-10-18
+updated: 2026-12-03
 ---
 No hay un solo lugar que sea el más barato para todo. La forma de pagar menos es saber **qué comprar en cada tipo de tienda**. Esta guía te ayuda a decidir dónde es más barato hacer mercado según el producto.
 
+## Comparación de precios en cinco cadenas
+
+| Producto | D1 | Megatiendas | Mercaldas | Olímpica | Jumbo |
+|---|---|---|---|---|---|
+| Arroz, 1 kg | **$2.775** | $3.290 | $3.767 | $2.863 | $3.510 |
+| Lenteja, 500 g | **$1.590** | $1.745 | $2.150 | $1.900 | $2.750 |
+| Garbanzo, 500 g | $2.690 | $2.790 | **$2.600** | $2.925 | $3.150 |
+| Harina de maíz, 1 kg | **$2.550** | $2.890 | $3.100 | $3.150 | $2.990 |
+| Sal, 1 kg | $2.900 | **$2.550** | $2.600 | $2.650 | $2.950 |
+| Leche entera, 1 L | **$3.500** | $3.767 | $3.778 | $3.688 | $3.544 |
+| Huevos, 30 unidades | $14.490 | **$12.990** | $14.667 | $17.490 | $15.490 |
+| Crema dental, 100 ml | $5.950 | **$5.445** | $5.667 | $5.800 | $5.800 |
+| Pan tajado, 500 g | $3.322 | **$3.211** | $4.125 | $4.044 | $6.226 |
+| Café molido, 500 g | $19.450 | $23.325 | **$18.100** | $19.988 | $23.500 |
+| **Total** | **$59.217** | **$62.003** | **$60.553** | **$64.498** | **$69.910** |
+
+En negrita, el precio más bajo de cada fila. Son precios de catálogo en línea del 3 de diciembre de 2026, llevados al mismo tamaño para poder compararlos. En la [comparación completa](/blog/comparacion-precios-supermercados-colombia) explicamos cómo la hicimos.
+
 ## Tiendas de descuento
 
-Cadenas como D1 o Ara popularizaron en Colombia el formato de tienda pequeña, con surtido corto y muchas marcas propias.
+Mira esta [lista de mercado en D1 con precios](/blog/lista-de-mercado-en-d1). Cadenas como D1 o Ara popularizaron en Colombia el formato de tienda pequeña, con surtido corto y muchas marcas propias.
 
 **Conviene para:** granos, harinas, enlatados, lácteos de larga vida, galletas, aseo del hogar y aseo personal básico.
 

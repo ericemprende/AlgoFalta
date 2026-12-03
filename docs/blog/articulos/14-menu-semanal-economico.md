@@ -1,10 +1,11 @@
 ---
-title: Menú semanal económico para una familia colombiana
+title: Menú semanal económico colombiano, con lista de mercado
 slug: menu-semanal-economico
-description: Menú semanal económico con desayuno, almuerzo y comida para una familia colombiana, con platos típicos, sobrados aprovechados y la lista de mercado.
+description: Menú de lunes a domingo con desayuno, almuerzo y comida: platos colombianos sencillos, sobrados bien aprovechados y la lista de mercado para 4 personas.
 keyword: menú semanal económico
 category: Organización
 date: 2026-10-18
+updated: 2026-12-03
 ---
 Planear lo que vas a comer en la semana es el truco que más plata ahorra en el mercado: compras solo lo que necesitas, aprovechas los sobrados y te olvidas de la pregunta diaria de "¿qué hacemos hoy?". Este **menú semanal económico** usa platos sencillos de la cocina colombiana.
 
@@ -42,6 +43,8 @@ Planear lo que vas a comer en la semana es el truco que más plata ahorra en el 
 - **Desayuno:** tamal o arepa con huevo y chocolate
 - **Almuerzo:** ajiaco o sancocho para toda la familia
 - **Comida:** lo que sobró del almuerzo
+
+¿Solo necesitas lo fresco? Usa la [lista de mercado semanal](/blog/lista-de-mercado-semanal).
 
 ## Por qué este menú ahorra
 

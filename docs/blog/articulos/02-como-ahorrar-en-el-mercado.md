@@ -1,5 +1,5 @@
 ---
-title: Cómo ahorrar en el mercado: 15 trucos que sí funcionan en Colombia
+title: Cómo ahorrar en el mercado: 15 trucos que sí funcionan
 slug: como-ahorrar-en-el-mercado
 description: 15 trucos prácticos para ahorrar en el mercado en Colombia: lista, presupuesto, marcas propias, plaza de mercado, comparar precios y evitar el desperdicio.
 keyword: cómo ahorrar en el mercado

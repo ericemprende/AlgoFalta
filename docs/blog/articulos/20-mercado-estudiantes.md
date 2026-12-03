@@ -1,5 +1,5 @@
 ---
-title: Mercado para estudiantes universitarios: barato, rápido y sin complicaciones
+title: Mercado para estudiantes universitarios: lista barata
 slug: mercado-para-estudiantes-universitarios
 description: Lista de mercado para estudiantes universitarios en Colombia: productos baratos, recetas rápidas, cómo cocinar con poco tiempo y cómo dividir con compañeros.
 keyword: mercado para estudiantes
