@@ -11,3 +11,33 @@
 .espera .trampa{position:absolute;left:-9999px}
 .espera.ok .fila,.espera.ok .nota{display:none}
 @media (max-width:480px){.espera button{flex:1 1 100%}}
+.perfil{width:min(480px,calc(100vw - 24px));max-height:calc(100dvh - 24px);margin:auto;padding:0;border:0;border-radius:24px;background:var(--bg);color:var(--fg);font:400 1rem/1.45 var(--font);text-align:left;overflow-y:auto}
+.perfil::backdrop{background:rgba(48,32,54,.6)}
+.perfil form{position:relative;display:flex;flex-direction:column;gap:14px;padding:24px}
+.perfil [hidden]{display:none!important}
+.perfil h2{margin:0;padding-right:36px;font-size:1.5rem;font-weight:900;line-height:1.2}
+.perfil p{margin:0}
+.perfil .sub,.perfil .nota{color:var(--muted)}
+.perfil .nota{font-size:.82rem}
+.perfil .nota a{color:inherit}
+.perfil .campo{display:flex;flex-direction:column;gap:5px;font-weight:800}
+.perfil .campo input,.perfil select{width:100%;min-width:0;font:600 1rem var(--font);padding:11px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg)}
+.perfil .tel{display:flex;align-items:center;gap:8px}
+.perfil .ind:empty{display:none}
+.perfil .acepta{display:flex;gap:10px;align-items:flex-start;font-size:.92rem}
+.perfil .acepta input{width:20px;height:20px;flex:none;margin:0;accent-color:#C42A5D}
+.perfil fieldset{border:0;margin:0;padding:0;min-width:0}
+.perfil legend{padding:0;margin-bottom:8px;font-weight:800}
+.perfil .ops{display:flex;flex-wrap:wrap;gap:8px}
+.perfil .ops label{position:relative;cursor:pointer}
+.perfil .ops input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.perfil .ops span{display:block;padding:8px 14px;border:2px solid var(--line);border-radius:999px;font-weight:700;font-size:.92rem}
+.perfil .ops input:checked+span{background:#C42A5D;border-color:#C42A5D;color:#fff}
+.perfil .ops input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
+.perfil .msg{font-weight:800;color:var(--accent)}
+.perfil .msg:empty{display:none}
+.perfil .acc{display:flex;gap:10px}
+.perfil .acc button{border:0;border-radius:999px;padding:13px 22px;font:800 1rem var(--font);cursor:pointer;background:#C42A5D;color:#fff}
+.perfil .acc .luego{background:transparent;color:var(--fg)}
+.perfil .acc button:disabled{opacity:.6}
+.perfil .cerrar{position:absolute;top:14px;right:14px;width:40px;height:40px;border:0;border-radius:50%;background:var(--soft);color:var(--fg);font:700 1.4rem/1 var(--font);cursor:pointer}
