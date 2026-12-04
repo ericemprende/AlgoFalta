@@ -4,7 +4,8 @@ slug: lista-de-mercado-para-3-personas
 description: Lista de mercado mensual para 3 personas en Colombia con cantidades y precios: unos $534.240 al mes, con comida, frutas, verduras y aseo.
 keyword: lista de mercado para 3 personas
 category: Listas de mercado
-date: 2026-12-04
+date: 2026-11-18
+updated: 2026-12-04
 ---
 Una **lista de mercado para 3 personas** con comida y aseo para todo el mes cuesta cerca de **$534.240** en Colombia, si eliges opciones económicas y cocinas en la casa. Son unos $178.080 por persona. Abajo están las cantidades y los precios.
 

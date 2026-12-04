@@ -4,7 +4,8 @@ slug: lista-de-mercado-en-d1
 description: Lista de mercado en D1 con precios de diciembre de 2026: 22 productos básicos de comida y aseo por $194.390, y lo que conviene comprar en otro lado.
 keyword: lista de mercado en D1
 category: Ahorro
-date: 2026-12-03
+date: 2026-11-22
+updated: 2026-12-03
 ---
 ¿Cuánto cuesta un mercado básico comprando solo en D1? Esta **lista de mercado en D1** tiene 22 productos de comida y aseo y suma **$194.390**.
 

@@ -4,7 +4,7 @@ slug: como-dividir-gastos-con-roommates
 description: Guía práctica para dividir gastos con roommates: arriendo, servicios, mercado común y aseo. Métodos de reparto y cómo llevar cuentas claras.
 keyword: dividir gastos con roommates
 category: Cuentas claras
-date: 2026-10-18
+date: 2026-10-26
 ---
 Vivir con roommates es una gran forma de ahorrar en arriendo, pero la plata es la causa número uno de los roces en un apartamento compartido. La buena noticia: casi todos los problemas se evitan con reglas claras desde el primer día. Así puedes **dividir gastos con roommates** sin peleas.
 

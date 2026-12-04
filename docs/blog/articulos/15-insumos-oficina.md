@@ -4,7 +4,7 @@ slug: lista-de-insumos-para-oficina
 description: Lista de insumos de cafetería, aseo y papelería para oficina en Colombia, lista para copiar, y cómo organizar las compras para que no falte el café.
 keyword: insumos para oficina
 category: Negocios
-date: 2026-10-18
+date: 2026-11-04
 updated: 2026-12-03
 ---
 En una oficina, que se acabe el café un lunes es casi una emergencia. Los **insumos para oficina** de cafetería y aseo son pequeños gastos que, mal organizados, generan compras de urgencia más caras y empleados de mal genio. Esta lista y estos consejos te ayudan a tenerlo bajo control.

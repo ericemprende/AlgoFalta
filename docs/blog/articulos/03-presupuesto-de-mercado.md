@@ -4,7 +4,7 @@ slug: presupuesto-de-mercado-familiar
 description: Aprende a hacer un presupuesto de mercado familiar en Colombia: cuánto destinar, cómo repartirlo por categorías y cómo controlarlo durante el mes.
 keyword: presupuesto de mercado familiar
 category: Ahorro
-date: 2026-10-18
+date: 2026-10-24
 ---
 Saber cuánto se va en mercado es el primer paso para controlarlo. Un **presupuesto de mercado familiar** no es una camisa de fuerza: es un mapa que te dice cuánto puedes gastar en cada cosa para que la plata alcance hasta fin de mes.
 

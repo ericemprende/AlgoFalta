@@ -4,7 +4,8 @@ slug: mercado-con-100-mil-pesos
 description: Qué mercado se puede hacer con 100 mil pesos en Colombia: lista de 18 productos que suma $98.670, una versión de 50 mil y comidas que salen.
 keyword: mercado con 100 mil pesos
 category: Ahorro
-date: 2026-12-04
+date: 2026-11-24
+updated: 2026-12-04
 ---
 Con **100 mil pesos** sí alcanza para un mercado con proteína, granos, fruta y verdura. Esta lista suma **$98.670** y le rinde a una persona unas dos semanas, o a dos personas cerca de una semana, cocinando en la casa.
 

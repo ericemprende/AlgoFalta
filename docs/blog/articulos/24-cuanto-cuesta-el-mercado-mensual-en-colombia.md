@@ -4,7 +4,8 @@ slug: cuanto-cuesta-el-mercado-mensual-en-colombia
 description: Cuánto vale el mercado del mes en Colombia para 1, 2 y 4 personas: $228.020, $415.630 y $764.090, con precios en línea y la lista usada.
 keyword: cuánto cuesta el mercado mensual en Colombia
 category: Ahorro
-date: 2026-12-03
+date: 2026-11-13
+updated: 2026-12-03
 ---
 Comprando opciones económicas y cocinando en la casa, el mercado del mes en Colombia cuesta alrededor de **$228.020 para una persona**, **$415.630 para dos** y **$764.090 para una familia de cuatro**. Son totales de listas concretas, con comida y aseo básico.
 

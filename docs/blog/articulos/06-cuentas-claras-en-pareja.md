@@ -4,7 +4,7 @@ slug: cuentas-claras-en-pareja
 description: Formas de repartir los gastos de la casa en pareja: mitad y mitad, proporcional al ingreso o cuenta común. Ventajas, ejemplos y cómo llevar el registro.
 keyword: cuentas claras en pareja
 category: Cuentas claras
-date: 2026-10-18
+date: 2026-10-30
 ---
 "Cuentas claras, amistades largas", dice el refrán, y en pareja aplica igual. Hablar de plata no es romántico, pero no hablar de plata es mucho peor. Tener **cuentas claras en pareja** evita resentimientos y les permite planear juntos.
 

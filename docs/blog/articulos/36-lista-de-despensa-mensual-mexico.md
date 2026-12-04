@@ -4,7 +4,8 @@ slug: lista-de-despensa-mensual-mexico
 description: Lista de despensa básica para un mes en México, para 4 personas, con cantidades y precios: unos $3,330.90. Cómo dividirla por quincena.
 keyword: lista de despensa básica para un mes
 category: Listas de mercado
-date: 2026-12-04
+date: 2026-11-21
+updated: 2026-12-04
 grupo: mensual
 lang: es-MX
 pais: México

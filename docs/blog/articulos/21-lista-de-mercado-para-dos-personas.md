@@ -4,7 +4,8 @@ slug: lista-de-mercado-para-dos-personas
 description: Lista de mercado mensual para dos personas en Colombia, con cantidades y precios: unos $415.630 al mes comprando opciones económicas.
 keyword: lista de mercado para dos personas
 category: Listas de mercado
-date: 2026-12-03
+date: 2026-11-11
+updated: 2026-12-03
 ---
 Una **lista de mercado para dos personas** con comida y aseo para el mes cuesta alrededor de **$415.630** si eliges opciones económicas y cocinas casi siempre en la casa. Abajo está la lista completa, con cantidades y precios.
 

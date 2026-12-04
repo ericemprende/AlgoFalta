@@ -4,7 +4,8 @@ slug: lista-de-mercado-semanal
 description: Lista de mercado semanal para una familia en Colombia: frescos, proteínas y lácteos por unos $117.480, más un plan para usar todo antes del domingo.
 keyword: lista de mercado semanal
 category: Listas de mercado
-date: 2026-12-03
+date: 2026-11-12
+updated: 2026-12-03
 ---
 El mercado semanal es el de lo fresco: lo que se daña si lo compras para todo el mes. Esta **lista de mercado semanal** para tres o cuatro personas cuesta cerca de **$117.480** y supone que ya tienes arroz, granos, aceite y café en la despensa.
 

@@ -4,7 +4,8 @@ slug: lista-de-mercado-quincenal
 description: Lista de mercado quincenal para una familia de 3 a 4 personas en Colombia: cantidades, precios y cómo repartirla entre las dos quincenas. Unos $322.520.
 keyword: lista de mercado quincenal
 category: Listas de mercado
-date: 2026-12-03
+date: 2026-11-16
+updated: 2026-12-03
 paises: si
 ---
 Si te pagan cada quince días, esta **lista de mercado quincenal** te sirve tal cual. Está pensada para una familia de tres a cuatro personas y cuesta alrededor de **$322.520** con opciones económicas.

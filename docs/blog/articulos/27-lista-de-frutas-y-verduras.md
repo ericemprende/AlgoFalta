@@ -4,7 +4,8 @@ slug: lista-de-frutas-y-verduras
 description: Lista de frutas y verduras para la semana en Colombia: cuáles comprar, cuánto duran, cómo escogerlas y qué va en la nevera, con precios de referencia.
 keyword: lista de frutas y verduras para el mercado
 category: Listas de mercado
-date: 2026-12-03
+date: 2026-11-17
+updated: 2026-12-03
 ---
 Esta **lista de frutas y verduras** te sirve para armar la compra de la semana sin repetir siempre tomate y cebolla. Incluye precios, cómo escoger cada cosa y en qué orden comerlas.
 

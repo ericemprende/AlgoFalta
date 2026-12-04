@@ -4,7 +4,7 @@ slug: como-ahorrar-en-el-mercado
 description: 15 trucos prácticos para ahorrar en el mercado en Colombia: lista, presupuesto, marcas propias, plaza de mercado, comparar precios y evitar el desperdicio.
 keyword: cómo ahorrar en el mercado
 category: Ahorro
-date: 2026-10-18
+date: 2026-10-19
 ---
 El mercado es uno de los gastos más grandes de cualquier hogar colombiano, y también uno de los más fáciles de recortar sin comer peor. No se trata de dejar de comprar, sino de comprar con intención. Estos son 15 trucos para **ahorrar en el mercado** que puedes aplicar desde esta semana.
 

@@ -4,7 +4,8 @@ slug: primer-mercado-apartamento-nuevo
 description: Te mudas y no hay ni sal: lista del primer mercado para un apartamento nuevo, con lo básico de cocina y aseo por unos $154.780 y lo que puede esperar.
 keyword: primer mercado para apartamento nuevo
 category: Listas de mercado
-date: 2026-12-03
+date: 2026-11-15
+updated: 2026-12-03
 ---
 El **primer mercado de un apartamento nuevo** es distinto a todos los demás: no hay sal, ni aceite, ni una esponja. Con esta lista tienes lo necesario para comer y limpiar los primeros días por cerca de **$154.780**.
 

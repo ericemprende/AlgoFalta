@@ -4,7 +4,7 @@ slug: menu-semanal-economico
 description: Menú de lunes a domingo con desayuno, almuerzo y comida: platos colombianos sencillos, sobrados bien aprovechados y la lista de mercado para 4 personas.
 keyword: menú semanal económico
 category: Organización
-date: 2026-10-18
+date: 2026-10-31
 updated: 2026-12-03
 ---
 Planear lo que vas a comer en la semana es el truco que más plata ahorra en el mercado: compras solo lo que necesitas, aprovechas los sobrados y te olvidas de la pregunta diaria de "¿qué hacemos hoy?". Este **menú semanal económico** usa platos sencillos de la cocina colombiana.

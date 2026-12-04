@@ -4,7 +4,7 @@ slug: mercado-para-estudiantes-universitarios
 description: Lista de mercado para estudiantes universitarios en Colombia: productos baratos, recetas rápidas, cómo cocinar con poco tiempo y cómo dividir con compañeros.
 keyword: mercado para estudiantes
 category: Listas de mercado
-date: 2026-10-18
+date: 2026-11-10
 ---
 Irse a estudiar a otra ciudad trae muchas cosas nuevas, y una de las más difíciles es el mercado: poca plata, poco tiempo y, muchas veces, poca experiencia en la cocina. Este **mercado para estudiantes** está pensado para comer bien con el presupuesto de una mesada.
 

@@ -4,7 +4,7 @@ slug: como-evitar-el-desperdicio-de-comida
 description: 12 consejos para evitar el desperdicio de comida en casa: planear, comprar justo, guardar bien, entender las fechas de vencimiento y aprovechar sobrados.
 keyword: evitar el desperdicio de comida
 category: Ahorro
-date: 2026-10-18
+date: 2026-11-02
 ---
 Cada fruta que se pudre en la nevera es plata que se va a la basura. Botar menos comida es probablemente la forma más fácil de ahorrar en el mercado sin cambiar lo que comes. Estos consejos te ayudan a **evitar el desperdicio de comida** en casa.
 

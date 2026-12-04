@@ -4,7 +4,8 @@ slug: lista-de-la-compra-mensual-espana
 description: Lista de la compra mensual en España para 1, 2 y 4 personas, con cantidades y precios de Mercadona: 85,01 €, 146,49 € y 261,37 €.
 keyword: lista de la compra mensual
 category: Listas de mercado
-date: 2026-12-04
+date: 2026-11-29
+updated: 2026-12-04
 grupo: mensual
 lang: es-ES
 pais: España

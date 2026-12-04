@@ -232,7 +232,7 @@ def article_page(a, all_posts):
     mins = max(3, round(a["words"] / 200))
     # Google corta los títulos cerca de 60 caracteres: la marca solo va si cabe.
     titulo = a["title"] if len(a["title"]) > 47 else f"{a['title']} | AlgoFalta"
-    fechas = fecha(a["date"]) if a["updated"] == a["date"] else f"Actualizado el {fecha(a['updated'])}"
+    fechas = fecha(a["date"]) if a["updated"] == a["date"] else f"{fecha(a['date'])} · Actualizado el {fecha(a['updated'])}"
     return (head(titulo, a["description"], url, extra, lang=a["lang"])
             + f"""<main class="wrap"><article>
 <nav class="crumbs"><a href="/">Inicio</a> › <a href="/blog">Blog</a> › {html.escape(a['category'])}</nav>

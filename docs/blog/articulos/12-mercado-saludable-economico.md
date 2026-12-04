@@ -4,7 +4,7 @@ slug: mercado-saludable-y-economico
 description: Cómo hacer un mercado saludable y económico en Colombia: proteínas baratas, frutas de cosecha, granos, qué evitar y una lista base para comer bien.
 keyword: mercado saludable y económico
 category: Ahorro
-date: 2026-10-18
+date: 2026-11-03
 ---
 Comer saludable no tiene por qué ser caro. De hecho, muchos de los alimentos más nutritivos de la cocina colombiana son también los más baratos. Así se arma un **mercado saludable y económico**.
 

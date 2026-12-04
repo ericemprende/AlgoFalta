@@ -4,7 +4,8 @@ slug: d1-o-ara-cual-es-mas-barato
 description: D1 o Ara: qué dicen las comparaciones de precios, cuánto cuestan hoy 14 básicos en D1 y cómo saber en cinco minutos cuál te conviene más.
 keyword: d1 o ara
 category: Ahorro
-date: 2026-12-04
+date: 2026-12-02
+updated: 2026-12-04
 ---
 **En las comparaciones que encontramos, D1 sale un poco más barato que Ara en los básicos, pero la diferencia es pequeña:** cerca del 3,5 % en una canasta de ocho productos. Para la mayoría, la mejor es la que quede más cerca y tenga lo que hay en la lista.
 

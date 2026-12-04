@@ -4,7 +4,8 @@ slug: lista-de-supermercado-mensual-ecuador
 description: Lista de compras de supermercado para un mes en Ecuador, para 4 personas, con precios en dólares: unos $158,15, más lo fresco del mercado.
 keyword: lista de compras supermercado mensual
 category: Listas de mercado
-date: 2026-12-04
+date: 2026-11-23
+updated: 2026-12-04
 grupo: mensual
 lang: es-EC
 pais: Ecuador

@@ -4,7 +4,7 @@ slug: marcas-propias-supermercados
 description: Marcas propias de supermercado en Colombia: quién las fabrica, en qué productos vale la pena cambiarse, en cuáles pensarlo y cómo probar sin arriesgar.
 keyword: marcas propias
 category: Ahorro
-date: 2026-10-18
+date: 2026-11-09
 updated: 2026-12-03
 ---
 Las **marcas propias** (o marcas blancas) son los productos que llevan el nombre o la marca de la cadena de supermercados. En Colombia son cada vez más comunes y, bien escogidas, pueden bajar bastante la cuenta del mercado.

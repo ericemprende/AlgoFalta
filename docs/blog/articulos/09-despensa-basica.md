@@ -4,7 +4,7 @@ slug: despensa-basica-colombiana
 description: Lista de despensa básica colombiana: granos, harinas, condimentos, enlatados y básicos de nevera para cocinar casi cualquier plato sin salir a la tienda.
 keyword: despensa básica
 category: Listas de mercado
-date: 2026-10-18
+date: 2026-10-28
 updated: 2026-12-03
 ---
 Una despensa bien surtida es la diferencia entre "no hay nada de comer" y preparar un almuerzo en veinte minutos. Esta es la **despensa básica** de una cocina colombiana: lo que conviene tener siempre para no depender del domicilio.

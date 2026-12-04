@@ -4,7 +4,8 @@ slug: lista-de-mercado-mensual-canada
 description: Cuánto cuesta el mercado en Canadá para 1 y 4 personas: $210.89 y $476.64 al mes, con precios oficiales y los nombres en inglés.
 keyword: cuánto cuesta la comida en Canadá
 category: Listas de mercado
-date: 2026-12-04
+date: 2026-12-03
+updated: 2026-12-04
 grupo: mensual
 lang: es-CA
 pais: Canadá

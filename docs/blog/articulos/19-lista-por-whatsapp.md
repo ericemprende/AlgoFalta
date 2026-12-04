@@ -4,7 +4,7 @@ slug: lista-de-mercado-por-whatsapp
 description: Tres formas de llevar la lista de mercado por WhatsApp sin que se pierda entre mensajes: nota fijada, chat aparte o un bot que la ordena por ti.
 keyword: lista de mercado por WhatsApp
 category: Organización
-date: 2026-10-18
+date: 2026-11-06
 updated: 2026-12-03
 ---
 En Colombia, WhatsApp es donde vive la familia. Es natural que la **lista de mercado por WhatsApp** sea la forma en que muchas casas se organizan: alguien escribe "se acabó el café" en el grupo y listo. El problema es lo que pasa después.

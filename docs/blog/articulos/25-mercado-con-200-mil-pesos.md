@@ -4,7 +4,8 @@ slug: mercado-con-200-mil-pesos
 description: Qué se puede comprar con 200 mil pesos de mercado en Colombia: lista de 24 productos con precios que suma $190.070 e ideas para rendirla.
 keyword: mercado con 200 mil pesos
 category: Ahorro
-date: 2026-12-03
+date: 2026-11-19
+updated: 2026-12-03
 ---
 Sí se puede hacer un **mercado con 200 mil pesos**. Esta lista suma **$190.070**, incluye proteínas, granos, frutas, verduras y aseo, y deja un pequeño margen por si algún precio está más alto en tu ciudad.
 

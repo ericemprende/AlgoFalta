@@ -4,7 +4,8 @@ slug: comparacion-precios-supermercados-colombia
 description: Comparamos 10 productos básicos en D1, Megatiendas, Mercaldas, Olímpica y Jumbo. La misma canasta va de $59.217 a $69.910. Mira la tabla completa.
 keyword: comparación de precios de supermercados en Colombia
 category: Ahorro
-date: 2026-12-03
+date: 2026-11-26
+updated: 2026-12-03
 ---
 Tomamos diez básicos del mercado y los buscamos el mismo día en cinco cadenas. La canasta más barata fue la de **D1, con $59.217**, y la más cara la de **Jumbo, con $69.910**. La diferencia es de $10.693 por los mismos diez productos.
 

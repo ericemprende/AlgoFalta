@@ -4,7 +4,8 @@ slug: lista-de-mercado-en-excel
 description: Descarga gratis la lista de mercado en Excel para Colombia: 36 productos con cantidades y precios, total automático y hoja de presupuesto.
 keyword: lista de mercado en excel
 category: Listas de mercado
-date: 2026-12-04
+date: 2026-11-28
+updated: 2026-12-04
 ---
 Aquí puedes **descargar gratis una lista de mercado en Excel** hecha para Colombia. Trae 36 productos con cantidades y precios, suma sola el total y te dice si te pasaste del presupuesto. No pide correo ni registro.
 

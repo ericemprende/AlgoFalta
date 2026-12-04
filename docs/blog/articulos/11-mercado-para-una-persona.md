@@ -4,7 +4,7 @@ slug: lista-de-mercado-para-una-persona
 description: Lista de mercado para una persona en Colombia: qué comprar, en qué cantidad y cuánto cuesta al mes (unos $228.020), sin botar comida.
 keyword: lista de mercado para una persona
 category: Listas de mercado
-date: 2026-10-18
+date: 2026-10-23
 updated: 2026-12-03
 ---
 Cuando vives solo, el reto no es la cantidad sino el desperdicio: los paquetes vienen para familias y la mitad se daña. Esta **lista de mercado para una persona** está pensada para comprar justo, cocinar fácil y no botar plata.

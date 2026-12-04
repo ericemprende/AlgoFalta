@@ -4,7 +4,7 @@ slug: comprar-al-por-mayor
 description: Cuándo vale la pena comprar al por mayor en Colombia: qué productos sí, cuáles no, cómo calcular el ahorro real y cómo hacer compras en grupo.
 keyword: comprar al por mayor
 category: Ahorro
-date: 2026-10-18
+date: 2026-11-08
 ---
 El paquete de 48 rollos de papel o el bulto de arroz parecen siempre un buen negocio. A veces lo son, a veces no. Antes de **comprar al por mayor**, conviene hacer cuentas.
 

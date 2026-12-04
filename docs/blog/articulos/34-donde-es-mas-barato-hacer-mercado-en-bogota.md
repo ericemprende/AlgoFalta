@@ -4,7 +4,8 @@ slug: donde-es-mas-barato-hacer-mercado-en-bogota
 description: Supermercados baratos en Bogotá, plazas de mercado y Corabastos: qué comprar en cada sitio, con precios del DANE y de tres cadenas.
 keyword: dónde es más barato hacer mercado en Bogotá
 category: Ahorro
-date: 2026-12-04
+date: 2026-11-30
+updated: 2026-12-04
 ---
 **En Bogotá sale más barato dividir el mercado en dos: granos, arroz, huevos y aseo en una tienda de descuento, y fruta y verdura en una plaza.** Los precios oficiales de Corabastos muestran por qué: la verdura cuesta mucho menos allá, pero el arroz y los huevos no.
 

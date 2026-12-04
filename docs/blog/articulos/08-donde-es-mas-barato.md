@@ -4,7 +4,7 @@ slug: donde-es-mas-barato-hacer-mercado
 description: Comparamos 10 básicos en D1, Olímpica, Jumbo y otras cadenas, y te contamos qué conviene comprar en tiendas de descuento, plaza, barrio y mayoristas.
 keyword: dónde es más barato hacer mercado
 category: Ahorro
-date: 2026-10-18
+date: 2026-10-20
 updated: 2026-12-04
 ---
 **De cinco cadenas que comparamos, D1 fue la más barata para hacer mercado en Colombia: $59.217 por diez básicos, frente a $69.910 en Jumbo.** Pero ninguna gana en todo. Si hubieras comprado cada producto donde estaba más barato, habrías pagado $55.312. Aquí ves qué conviene comprar en cada sitio.

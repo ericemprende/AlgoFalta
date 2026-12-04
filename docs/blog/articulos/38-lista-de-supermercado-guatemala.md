@@ -4,7 +4,8 @@ slug: lista-de-supermercado-guatemala
 description: Lista de supermercado para un mes en Guatemala, para 4 personas, con precios en quetzales: unos Q1,339.30. Comparada con la canasta básica.
 keyword: lista de supermercado Guatemala
 category: Listas de mercado
-date: 2026-12-04
+date: 2026-11-27
+updated: 2026-12-04
 grupo: mensual
 lang: es-GT
 pais: Guatemala

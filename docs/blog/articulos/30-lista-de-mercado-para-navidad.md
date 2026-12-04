@@ -4,7 +4,8 @@ slug: lista-de-mercado-para-navidad
 description: Lista de mercado para Navidad en Colombia: ingredientes de natilla, buñuelos y cena del 24, con cantidades, precios y cuándo comprar cada cosa sin correr.
 keyword: lista de mercado para Navidad
 category: Listas de mercado
-date: 2026-12-03
+date: 2026-12-04
+updated: 2026-12-04
 ---
 Entre las novenas, la cena del 24 y la de fin de año, diciembre es el mes en que el mercado más se desordena. Esta **lista de mercado para Navidad** separa lo de la natilla y los buñuelos de lo de la cena, para que compres por partes.
 

@@ -4,7 +4,7 @@ slug: lista-de-mercado-compartida
 description: Por qué una lista de mercado compartida evita olvidos y compras repetidas, y cómo organizarla en familia, en pareja o con roommates.
 keyword: lista de mercado compartida
 category: Organización
-date: 2026-10-18
+date: 2026-10-22
 ---
 "¿Quién compró leche?" "Yo pensé que tú ibas a traer." Si esta conversación te suena, el problema no es la memoria de nadie: es que cada uno tiene su propia lista en la cabeza. Una **lista de mercado compartida** resuelve eso.
 
