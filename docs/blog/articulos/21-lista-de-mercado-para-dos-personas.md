@@ -48,6 +48,8 @@ Una **lista de mercado para dos personas** con comida y aseo para el mes cuesta 
 
 Precios de catálogo en línea consultados el 3 de diciembre de 2026 en D1, Megatiendas y Mercaldas, tomando opciones económicas. Cambian según la ciudad, la sede y el día: úsalos como referencia, no como cotización.
 
+¿Son uno más? Usa la [lista de mercado para 3 personas](/blog/lista-de-mercado-para-3-personas).
+
 ## Qué comprar una vez al mes y qué cada semana
 
 - **Una vez al mes:** granos, arroz, pasta, aceite, café, enlatados, papel higiénico y aseo.

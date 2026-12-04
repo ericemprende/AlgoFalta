@@ -3,7 +3,7 @@
 // Un enlace con data-interes="plus" deja marcado el plan que le interesó a la persona.
 (function(){
   var RPC="https://zsnxudrexkvakkhsjicx.supabase.co/rest/v1/rpc/",KEY="sb_publishable_4Mf6w8HUX5wQpqJTfuYndg_dIT7MVU9",interes="gratis",dlg,token;
-  var PAISES=[["CO","Colombia","57"],["MX","México","52"],["PE","Perú","51"],["CL","Chile","56"],["EC","Ecuador","593"],["AR","Argentina","54"],["PA","Panamá","507"],["CR","Costa Rica","506"],["GT","Guatemala","502"],["DO","República Dominicana","1"],["ES","España","34"],["VE","Venezuela","58"],["US","Estados Unidos","1"],["ZZ","Otro país",""]];
+  var PAISES=[["CO","Colombia","57"],["MX","México","52"],["PE","Perú","51"],["CL","Chile","56"],["EC","Ecuador","593"],["AR","Argentina","54"],["PA","Panamá","507"],["CR","Costa Rica","506"],["GT","Guatemala","502"],["DO","República Dominicana","1"],["ES","España","34"],["VE","Venezuela","58"],["US","Estados Unidos","1"],["CA","Canadá","1"],["NI","Nicaragua","505"],["ZZ","Otro país",""]];
   function rpc(fn,datos){
     return fetch(RPC+fn,{method:"POST",headers:{"apikey":KEY,"Content-Type":"application/json"},body:JSON.stringify(datos)}).then(function(r){
       return r.text().then(function(t){var j=null;try{j=t?JSON.parse(t):null;}catch(e){}if(!r.ok)throw new Error(j&&j.message||"");return j;});});

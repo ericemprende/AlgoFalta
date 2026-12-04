@@ -40,6 +40,8 @@ Sí se puede hacer un **mercado con 200 mil pesos**. Esta lista suma **$190.070*
 
 Precios de catálogo en línea consultados el 3 de diciembre de 2026 en D1, Megatiendas y Mercaldas, tomando opciones económicas. Cambian según la ciudad, la sede y el día: úsalos como referencia, no como cotización.
 
+¿Tienes menos? Mira el [mercado con 100 mil pesos](/blog/mercado-con-100-mil-pesos), con una versión de 50 mil.
+
 ## ¿Para cuánto tiempo alcanza?
 
 - **Una persona:** unas tres semanas, reponiendo algo de fruta y verdura.

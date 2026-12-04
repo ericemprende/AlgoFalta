@@ -5,9 +5,9 @@ description: Comparamos 10 básicos en D1, Olímpica, Jumbo y otras cadenas, y t
 keyword: dónde es más barato hacer mercado
 category: Ahorro
 date: 2026-10-18
-updated: 2026-12-03
+updated: 2026-12-04
 ---
-No hay un solo lugar que sea el más barato para todo. La forma de pagar menos es saber **qué comprar en cada tipo de tienda**. Esta guía te ayuda a decidir dónde es más barato hacer mercado según el producto.
+**De cinco cadenas que comparamos, D1 fue la más barata para hacer mercado en Colombia: $59.217 por diez básicos, frente a $69.910 en Jumbo.** Pero ninguna gana en todo. Si hubieras comprado cada producto donde estaba más barato, habrías pagado $55.312. Aquí ves qué conviene comprar en cada sitio.
 
 ## Comparación de precios en cinco cadenas
 
@@ -25,11 +25,11 @@ No hay un solo lugar que sea el más barato para todo. La forma de pagar menos e
 | Café molido, 500 g | $19.450 | $23.325 | **$18.100** | $19.988 | $23.500 |
 | **Total** | **$59.217** | **$62.003** | **$60.553** | **$64.498** | **$69.910** |
 
-En negrita, el precio más bajo de cada fila. Son precios de catálogo en línea del 3 de diciembre de 2026, llevados al mismo tamaño para poder compararlos. En la [comparación completa](/blog/comparacion-precios-supermercados-colombia) explicamos cómo la hicimos.
+En negrita, el precio más bajo de cada fila. Son precios de catálogo en línea del 3 de diciembre de 2026, llevados al mismo tamaño para poder compararlos. En la [comparación completa](/blog/comparacion-precios-supermercados-colombia) explicamos cómo la hicimos. ¿Vives en la capital? Mira [dónde es más barato hacer mercado en Bogotá](/blog/donde-es-mas-barato-hacer-mercado-en-bogota), con plazas y precios de Corabastos.
 
 ## Tiendas de descuento
 
-Mira esta [lista de mercado en D1 con precios](/blog/lista-de-mercado-en-d1). Cadenas como D1 o Ara popularizaron en Colombia el formato de tienda pequeña, con surtido corto y muchas marcas propias.
+Mira esta [lista de mercado en D1 con precios](/blog/lista-de-mercado-en-d1). Cadenas como D1 o Ara popularizaron en Colombia el formato de tienda pequeña, con surtido corto y muchas marcas propias. Si dudas entre las dos, lee [D1 o Ara](/blog/d1-o-ara-cual-es-mas-barato).
 
 **Conviene para:** granos, harinas, enlatados, lácteos de larga vida, galletas, aseo del hogar y aseo personal básico.
 
@@ -77,7 +77,10 @@ Formatos como Makro, PriceSmart o los mayoristas de cada ciudad venden por volum
 ## Preguntas frecuentes
 
 ### ¿Cuál es el supermercado más barato de Colombia?
-Depende del producto y la ciudad. Las tiendas de descuento suelen ganar en productos empacados y marcas propias, y la plaza de mercado en frutas y verduras.
+En nuestra comparación de cinco cadenas, D1 tuvo el total más bajo en diez básicos: $59.217 el 3 de diciembre de 2026. Para frutas y verduras suele ganar la plaza de mercado.
+
+### ¿Dónde es más barato mercar para una sola persona?
+En una tienda de descuento para lo empacado y en la plaza o el fruver para comprar por unidades. Comprar al por mayor rara vez le conviene a una persona, porque parte se daña.
 
 ### ¿Vale la pena ir a varios supermercados?
 Solo si te quedan cerca o si la diferencia en tu compra es grande. Dividir entre un supermercado para lo seco y la plaza para lo fresco suele ser suficiente.

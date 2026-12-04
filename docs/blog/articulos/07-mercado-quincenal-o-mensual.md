@@ -5,7 +5,8 @@ description: Mercado quincenal o mensual: con cuál gastas menos, con cuál bota
 keyword: mercado quincenal o mensual
 category: Ahorro
 date: 2026-10-18
-updated: 2026-12-03
+updated: 2026-12-04
+paises: si
 ---
 En Colombia muchos hogares reciben el sueldo cada quince días, y la pregunta aparece sola: ¿hago un mercado grande al mes o dos medianos? La respuesta corta es que lo mejor suele ser combinarlos. Aquí te explicamos por qué y cómo decidir entre **mercado quincenal o mensual**.
 

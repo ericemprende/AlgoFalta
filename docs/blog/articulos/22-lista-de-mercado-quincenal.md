@@ -5,6 +5,7 @@ description: Lista de mercado quincenal para una familia de 3 a 4 personas en Co
 keyword: lista de mercado quincenal
 category: Listas de mercado
 date: 2026-12-03
+paises: si
 ---
 Si te pagan cada quince días, esta **lista de mercado quincenal** te sirve tal cual. Está pensada para una familia de tres a cuatro personas y cuesta alrededor de **$322.520** con opciones económicas.
 

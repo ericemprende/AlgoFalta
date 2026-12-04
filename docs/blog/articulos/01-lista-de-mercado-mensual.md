@@ -5,7 +5,10 @@ description: Lista de mercado mensual para una familia de 4 en Colombia: cantida
 keyword: lista de mercado mensual
 category: Listas de mercado
 date: 2026-10-18
-updated: 2026-12-03
+updated: 2026-12-04
+grupo: mensual
+lang: es-CO
+pais: Colombia
 ---
 Hacer el mercado del mes sin lista es la forma más rápida de gastar de más y, aun así, volver a la tienda a los tres días porque se acabó el aceite. Una **lista de mercado mensual** bien armada te ahorra plata, tiempo y discusiones en la casa.
 
@@ -109,7 +112,9 @@ Lo fresco conviene comprarlo cada semana o cada quince días en la plaza o en la
 
 Precios de catálogo en línea consultados el 3 de diciembre de 2026 en D1, Megatiendas y Mercaldas, tomando opciones económicas. Cambian según la ciudad, la sede y el día: úsalos como referencia, no como cotización.
 
-Si en tu casa son menos, mira la [lista de mercado para dos personas](/blog/lista-de-mercado-para-dos-personas) o la [lista para una persona](/blog/lista-de-mercado-para-una-persona). Si te pagan por quincena, usa la [lista de mercado quincenal](/blog/lista-de-mercado-quincenal).
+Si en tu casa son menos, mira la [lista de mercado para 3 personas](/blog/lista-de-mercado-para-3-personas), la [lista de mercado para dos personas](/blog/lista-de-mercado-para-dos-personas) o la [lista para una persona](/blog/lista-de-mercado-para-una-persona). Si te pagan por quincena, usa la [lista de mercado quincenal](/blog/lista-de-mercado-quincenal).
+
+¿La quieres editable? Descarga gratis la [lista de mercado en Excel](/blog/lista-de-mercado-en-excel): trae estos productos y suma el total sola.
 
 ## Cómo usar esta lista sin gastar de más
 

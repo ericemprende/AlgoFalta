@@ -6,6 +6,8 @@ Uso:  python docs/blog/generar.py
 Formato de cada artículo: front matter (clave: valor) entre líneas '---', y
 markdown mínimo: ## / ### títulos, párrafos, listas '- ' y '1. ', '> ' destacado,
 **negrita**, [texto](url) y tablas '| a | b |' (la primera fila es el encabezado).
+Campos opcionales 'lang' (es-MX), 'pais' (México) y 'grupo': los artículos del mismo grupo son la misma página para
+varios países; se enlazan entre sí con hreflang y con un selector. 'paises: si' muestra solo el selector.
 Campo opcional 'updated': fecha de la última actualización de fondo. Los ### bajo '## Preguntas frecuentes' se publican
 también como FAQPage en JSON-LD.
 """
@@ -50,6 +52,7 @@ def parse(path):
     meta = dict(l.split(":", 1) for l in fm.strip().splitlines())
     meta = {k.strip(): v.strip() for k, v in meta.items()}
     meta["updated"] = meta.get("updated", meta["date"])
+    meta["lang"] = meta.get("lang", "es-CO")
     out, faq, lst, in_faq, q = [], [], None, False, None
 
     def close():
@@ -100,12 +103,12 @@ def slugify(t):
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 
 
-def head(title, desc, url, extra="", tipo="article"):
-    return f"""<!doctype html><html lang="es-CO"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+def head(title, desc, url, extra="", tipo="article", lang="es-CO"):
+    return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{url}"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="{tipo}"><meta property="og:site_name" content="AlgoFalta"><meta property="og:title" content="{html.escape(title)}">
-<meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:locale" content="es_CO">
+<meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:locale" content="{lang.replace("-", "_")}">
 <link rel="alternate" type="application/rss+xml" title="Blog de AlgoFalta" href="{SITE}/blog/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap">
@@ -122,6 +125,25 @@ FORM = '''<form class="espera"><div class="fila"><input type="email" name="email
 
 CTA = f"""<div class="cta" id="espera"><b>¿Y si la lista se armara sola?</b><p>AlgoFalta es la lista de mercado compartida de la casa: todos ven lo que falta en tiempo real, con precios de referencia y cuentas claras de quién pagó qué. Llega pronto a iPhone y Android, con plan gratis.</p>{FORM}</div>"""
 CTA_MEDIO = f"""<div class="cta"><b>Lleva esta lista en el celular</b><p>Estamos por lanzar AlgoFalta, la app para compartir la lista de mercado con tu casa y ver cuánto vas a gastar. Déjanos tu correo y te avisamos.</p>{FORM}</div>"""
+
+# Fuera de Colombia no prometemos precios de referencia: el catálogo empieza aquí.
+CTA_PAIS = f"""<div class="cta"><b>Lleva esta lista en el celular</b><p>AlgoFalta es la lista de compras compartida de la casa: todos ven lo que falta en tiempo real. Déjanos tu correo y tu país, y te avisamos del lanzamiento.</p>{FORM}</div>"""
+
+
+def versiones(a, posts):
+    """Selector de país de las páginas que existen para varios países."""
+    if not (a.get("grupo") or a.get("paises")):
+        return ""
+    vs = sorted((p for p in posts if p.get("grupo") == a.get("grupo", "mensual")), key=lambda p: (p["pais"] != "Colombia", p["pais"]))
+    return '<nav class="paises" aria-label="Elige tu país"><span>Lista del mes en:</span>' + "".join(
+        f'<b aria-current="page">{p["pais"]}</b>' if p["slug"] == a["slug"] else
+        f'<a href="/blog/{p["slug"]}" hreflang="{p["lang"]}">{p["pais"]}</a>' for p in vs) + "</nav>\n"
+
+
+def hreflang(a, posts):
+    vs = [p for p in posts if a.get("grupo") and p.get("grupo") == a["grupo"]]
+    return "".join(f'\n<link rel="alternate" hreflang="{l}" href="{SITE}/blog/{p["slug"]}">'
+                   for p in vs for l in ([p["lang"], "x-default"] if p["lang"] == "es-CO" else [p["lang"]]))
 
 
 def figura(slug, n, img, lazy=True):
@@ -174,7 +196,7 @@ def con_bloques(a):
     partes = re.split(r"(?=<h2 )", con_imagenes(a))
     if len(partes) > 4:
         partes[-1] = afiliados(a["slug"]) + anuncio() + partes[-1]
-        partes[3] = CTA_MEDIO + "\n" + partes[3]
+        partes[3] = (CTA_MEDIO if a["lang"] == "es-CO" else CTA_PAIS) + "\n" + partes[3]
     return "".join(partes)
 
 
@@ -185,7 +207,7 @@ def article_page(a, all_posts):
     alt = html.escape(IMGS[a["slug"]][0]["alt"])
     ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": a["title"],
            "description": a["description"], "datePublished": a["date"], "dateModified": a["updated"],
-           "inLanguage": "es-CO", "keywords": a["keyword"], "image": imgs,
+           "inLanguage": a["lang"], "keywords": a["keyword"], "image": imgs,
            "mainEntityOfPage": {"@type": "WebPage", "@id": url, "primaryImageOfPage": {"@type": "ImageObject", "url": img}},
            "author": {"@type": "Organization", "name": "AlgoFalta", "url": SITE},
            "publisher": {"@type": "Organization", "name": "AlgoFalta", "url": SITE,
@@ -200,21 +222,23 @@ def article_page(a, all_posts):
     extra = (f'\n<meta property="og:image" content="{img}"><meta property="og:image:alt" content="{alt}"><meta property="og:image:width" content="1200">'
              f'<meta property="og:image:height" content="675"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{img}">'
              f'<meta property="article:published_time" content="{a["date"]}"><meta property="article:modified_time" content="{a["updated"]}">')
-    extra += anuncios_head()
+    extra += hreflang(a, all_posts) + anuncios_head()
     extra += "".join(f'\n<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     related = [p for p in all_posts if p["category"] == a["category"] and p["slug"] != a["slug"]]
     related += [p for p in all_posts if p not in related and p["slug"] != a["slug"]]
+    # Las páginas de otros países se enlazan desde el selector, no desde aquí.
+    related = [p for p in related if p["lang"] == "es-CO"]
     rel = "".join(f'<li><a href="/blog/{p["slug"]}">{html.escape(p["title"])}</a></li>' for p in related[:3])
     mins = max(3, round(a["words"] / 200))
     # Google corta los títulos cerca de 60 caracteres: la marca solo va si cabe.
     titulo = a["title"] if len(a["title"]) > 47 else f"{a['title']} | AlgoFalta"
     fechas = fecha(a["date"]) if a["updated"] == a["date"] else f"Actualizado el {fecha(a['updated'])}"
-    return (head(titulo, a["description"], url, extra)
+    return (head(titulo, a["description"], url, extra, lang=a["lang"])
             + f"""<main class="wrap"><article>
 <nav class="crumbs"><a href="/">Inicio</a> › <a href="/blog">Blog</a> › {html.escape(a['category'])}</nav>
 <h1>{html.escape(a['title'])}</h1><p class="meta">{fechas} · {mins} min de lectura</p>
-{con_bloques(a)}
-{CTA}
+{versiones(a, all_posts)}{con_bloques(a)}
+{CTA if a["lang"] == "es-CO" else CTA_PAIS.replace('class="cta"', 'class="cta" id="espera"')}
 </article><aside class="rel"><h2>Sigue leyendo</h2><ul>{rel}</ul></aside></main>
 """ + FOOT)
 

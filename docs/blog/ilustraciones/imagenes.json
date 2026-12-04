@@ -136,5 +136,35 @@
   "lista-de-mercado-para-navidad": [
     {"foto":"Colombian Christmas table with a plate of golden round cheese buñuelos, a caramel-colored natilla with cinnamon sliced on a plate, warm string lights and a small nativity softly blurred.","alt":"Buñuelos y natilla en una mesa de Navidad"},
     {"k":"lista","t":"Mercado de Navidad","c":"Compra primero","i":["Natilla","Mezcla para buñuelos","Panela y canela","Arroz y aceite","Bebidas","Desechables"],"antes":"Cómo repartir los gastos de la familia","alt":"Mercado de Navidad: natilla, mezcla para buñuelos, panela y canela, arroz y aceite, bebidas, desechables"}
+  ],
+  "lista-de-mercado-para-3-personas": [
+    {"foto":"A Colombian mother, father and young son at a wooden kitchen table sorting a month's groceries: eggs, rice and beans in plain bags, chicken tray, plantains, papaya, tomatoes and milk.","alt":"Familia de tres organizando el mercado del mes en la cocina"}
+  ],
+  "mercado-con-100-mil-pesos": [
+    {"foto":"A small thrifty grocery haul neatly laid out on a worn wooden table beside an open worn wallet: one bag of rice, lentils, red beans, a tray of eggs, chicken thighs on a plate, two tomatoes, bananas, a pumpkin wedge and a loaf of bread, all plain packaging.","alt":"Mercado sencillo con arroz, granos, huevos, pollo y frutas junto a una billetera"}
+  ],
+  "d1-o-ara-cual-es-mas-barato": [
+    {"foto":"A shopper in a small Latin American discount grocery store holding two similar plain unlabeled bags of rice, one in each hand, comparing them, cardboard display boxes softly blurred behind.","alt":"Persona comparando dos bolsas de arroz en una tienda de descuento"}
+  ],
+  "donde-es-mas-barato-hacer-mercado-en-bogota": [
+    {"foto":"Inside a busy traditional market hall in Bogota with high roof, a vendor in an apron handing a bag of potatoes to a customer in a jacket, crates of potatoes, onions, carrots and bananas in the foreground.","alt":"Vendedora entregando papa a un cliente en una plaza de mercado de Bogotá"}
+  ],
+  "lista-de-mercado-en-excel": [
+    {"foto":"A person at a kitchen table planning groceries on an open laptop seen from behind so the screen is not visible, with eggs, tomatoes, plantains, a cup of coffee and a pen beside it.","alt":"Persona planeando el mercado en un computador en la cocina"}
+  ],
+  "lista-de-despensa-mensual-mexico": [
+    {"foto":"A Mexican family kitchen table with a month's pantry groceries: corn tortillas in a cloth, pinto beans in a jar, rice, tray of white eggs, tomatoes, serrano chiles, limes, avocados, a papaya and a whole chicken, talavera tiles blurred behind.","alt":"Despensa mexicana del mes con tortillas, frijol, huevo, jitomate y aguacate"}
+  ],
+  "lista-de-supermercado-mensual-ecuador": [
+    {"foto":"Ecuadorian home kitchen counter with monthly groceries: green plantains, potatoes, red onions, fresh white cheese, a tray of eggs, bags of rice and lentils in plain packaging, avocados, limes and naranjilla fruit, Andean daylight.","alt":"Compras del mes en Ecuador con verde, papa, queso fresco, huevos y aguacate"}
+  ],
+  "lista-de-supermercado-guatemala": [
+    {"foto":"Guatemalan home kitchen table with monthly groceries on a colorful woven textile runner: black beans, rice, corn tortillas, chayote squash, plantains, carrots, papaya, eggs and fresh cheese.","alt":"Compras del mes en Guatemala con frijol negro, güisquil, plátano y huevos"}
+  ],
+  "lista-de-la-compra-mensual-espana": [
+    {"foto":"Bright Spanish apartment kitchen counter with monthly groceries: a glass bottle of olive oil, baguette bread, chickpeas and lentils in jars, eggs, oranges in a net, courgettes, tomatoes, lettuce and milk cartons without labels.","alt":"Compra del mes en España con aceite de oliva, pan, legumbres, naranjas y huevos"}
+  ],
+  "lista-de-mercado-mensual-canada": [
+    {"foto":"A Latino couple in winter sweaters unpacking groceries in a Canadian apartment kitchen with snow visible through the window: large bag of potatoes, carrots, eggs, bananas, avocados, plantains and a big plain milk jug.","alt":"Pareja latina guardando el mercado en Canadá con nieve en la ventana"}
   ]
 }
